@@ -41,5 +41,11 @@
   "plans_b2b": "B2B · Equipes",
   "plans_b2b_desc": "Assentos corporativos, turmas fechadas e plano de autonomia para times de engenharia e plataforma.",
   "plans_b2g": "B2G · Setor Público",
-  "plans_b2g_desc": "Assinatura recorrente, pacotes e turmas dedicadas com suporte ao Kit Inex por notório saber (Lei nº 14.133/2021)."
+  "plans_b2g_desc": "Assinatura recorrente, pacotes e turmas dedicadas com suporte ao Kit Inex por notório saber (Lei nº 14.133/2021).",
+  "kafka_training_title": "Treinamento Apache Kafka em Produção",
+  "related_training": "Treinamento em destaque",
+  "view_training": "Abrir treinamento",
+  "trainings_title": "Treinamentos",
+  "trainings_subtitle": "Formações técnicas aprofundadas por tecnologia Open Source, com aula de demonstração e acesso B2C, B2B e B2G.",
+  "other_categories": "Presente nas categorias de hacking"
 }

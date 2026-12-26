@@ -1,9 +1,13 @@
 <script setup lang="ts">
 import type { HackingItem } from '~/composables/useHackingCatalog'
 
-const props = defineProps<{
-  item: HackingItem | null
-}>()
+const props = withDefaults(defineProps<{
+  item?: HackingItem | null
+  title?: string
+}>(), {
+  item: null,
+  title: '',
+})
 
 const open = defineModel<boolean>('open', { default: false })
 const { t } = useI18n()
@@ -11,13 +15,14 @@ const { t } = useI18n()
 const name = ref('')
 const email = ref('')
 const emailError = ref('')
+const heading = computed(() => props.item?.title ?? props.title)
 
 onKeyStroke('Escape', () => {
   open.value = false
 })
 
-watch(() => props.item, (item) => {
-  if (item) {
+watch(open, (isOpen) => {
+  if (isOpen) {
     name.value = ''
     email.value = ''
     emailError.value = ''
@@ -39,7 +44,7 @@ function submit() {
 <template>
   <Teleport to="body">
     <div
-      v-if="open && item"
+      v-if="open && heading"
       class="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 p-4 backdrop-blur-md"
       role="dialog"
       aria-modal="true"
@@ -60,7 +65,7 @@ function submit() {
               {{ t('hacking.notify_title') }}
             </h3>
             <p class="text-sm text-white/80">
-              {{ item.title }}
+              {{ heading }}
             </p>
           </div>
           <button

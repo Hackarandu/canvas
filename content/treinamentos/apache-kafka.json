@@ -1,0 +1,66 @@
+{
+  "slug": "apache-kafka",
+  "title": "Apache Kafka em Produção · Arquitetura, Operação e Tuning",
+  "technology": "Apache Kafka",
+  "kicker": "Treinamento 01 · Streaming Distribuído",
+  "tagline": "Do desenho de tópicos e particionamento à recuperação de broker sob carga — sem POC de brinquedo.",
+  "description": "Treinamento hands-on de nível sênior para quem já roda ou vai operar Apache Kafka em ambiente crítico de Open Source. Trabalhamos sobre um cluster real com replicação, idempotência, transações, Schema Registry, connectores CDC e backpressure, com foco nas decisões que sustentam SLA em produção e na autonomia da equipe para diagnosticar incidentes sem depender de consultoria.",
+  "level": "Sênior / Arquiteto / SRE de Dados",
+  "duration": "24h",
+  "pace": "3 dias intensivos · 8h/dia",
+  "format": "Laboratório remoto + simulação de incidente + code review",
+  "status": "Disponível",
+  "categories": ["hacking-tracks", "hacking-career", "hacking-camp", "hacking-f1"],
+  "stack": ["Apache Kafka", "Apache Flink", "Apache ZooKeeper", "KRaft", "Schema Registry", "Kafka Connect", "Debezium", "Apache Iceberg", "Prometheus", "Grafana"],
+  "prerequisites": [
+    "Experiência com sistemas distribuídos, filas ou pipelines de dados em produção",
+    "Domínio de Linux, rede TCP/IP, Docker e uma linguagem de runtime (Java, Python ou Scala)",
+    "Noções de SQL e modelagem de eventos"
+  ],
+  "outcomes": [
+    "Dimensionar partições, réplicas e retenção por perfil de carga e requisito de ordenação",
+    "Operar cluster KRaft com garantias de idempotência, exactly-once e recuperação controlada de broker",
+    "Diagnosticar lag de consumer, rebalanceamento, hot partition e pressão de disco sob incidente",
+    "Integrar CDC com Debezium e Schema Registry e publicar em camada analítica Iceberg"
+  ],
+  "modules": [
+    {
+      "title": "Arquitetura do cluster: KRaft, partições e replicação",
+      "hours": "5h",
+      "summary": "Controller quorum, ISR, eleição de líder, modelo de armazenamento em disco e dimensionamento de partições por throughput e ordenação."
+    },
+    {
+      "title": "Produtores e consumidores: garantias e semântica",
+      "hours": "5h",
+      "summary": "Acks, idempotência, transações, offsets, consumer groups, rebalanceamento cooperativo e controle de backpressure."
+    },
+    {
+      "title": "Schema Registry, Connect e CDC com Debezium",
+      "hours": "5h",
+      "summary": "Evolução compatível de schema, conectores de origem e sumidouro, captura de mudanças de PostgreSQL e entrega em Apache Iceberg."
+    },
+    {
+      "title": "Observabilidade, tuning e resposta a incidente",
+      "hours": "6h",
+      "summary": "Métricas Prometheus, Grafana, lag por partição, compressão, retenção, quotas, substituição de disco e exercício de perda de broker."
+    },
+    {
+      "title": "Projeto final: plataforma de eventos defendida em revisão técnica",
+      "hours": "3h",
+      "summary": "Desenho ponta a ponta com restrições de infraestrutura on-premise, plano de capacidade e runbook de operação."
+    }
+  ],
+  "demo": {
+    "title": "Broker fora do ar: reeleição de líder e lag sem perder mensagem",
+    "duration": "18 min",
+    "summary": "Aula de degustação com cluster KRaft de três brokers, producer idempotente e consumidor transacional; derrubamos um broker ao vivo, acompanhamos a eleição de líder e validamos zero perda com verificação de offsets.",
+    "lab": "Docker Compose com três brokers KRaft, Schema Registry, Kafka Connect, Debezium, Prometheus e Grafana; roteiro de injeção de falha e dataset de eventos sintéticos.",
+    "repo": "https://github.com/ambientelivre/hackarandu-demo-apache-kafka"
+  },
+  "access": {
+    "plans": ["B2C", "B2B", "B2G"],
+    "note": "Aula de demonstração aberta antes da matrícula. Compra individual, assentos para equipes ou turma fechada com transferência de conhecimento e Kit Inex para o setor público.",
+    "kitInex": true
+  },
+  "featured": true
+}

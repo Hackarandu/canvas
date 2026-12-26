@@ -41,5 +41,11 @@
   "plans_b2b": "B2B · Teams",
   "plans_b2b_desc": "Corporate seats, private cohorts and an autonomy plan for engineering and platform teams.",
   "plans_b2g": "B2G · Public Sector",
-  "plans_b2g_desc": "Recurring subscription, packages and dedicated cohorts with Kit Inex support (Law 14.133/2021)."
+  "plans_b2g_desc": "Recurring subscription, packages and dedicated cohorts with Kit Inex support (Law 14.133/2021).",
+  "kafka_training_title": "Apache Kafka in Production Training",
+  "related_training": "Featured training",
+  "view_training": "Open training",
+  "trainings_title": "Trainings",
+  "trainings_subtitle": "In-depth hands-on training by Open Source technology, with demo lesson and B2C, B2B and B2G access.",
+  "other_categories": "Available across hacking divisions"
 }

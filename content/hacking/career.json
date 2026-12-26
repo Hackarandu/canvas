@@ -10,6 +10,11 @@
     { "label": "Ritmo", "value": "4–6 meses" },
     { "label": "Nível", "value": "Sênior / Liderança Técnica" }
   ],
+  "relatedTraining": {
+    "slug": "apache-kafka",
+    "label": "Apache Kafka em Produção",
+    "callout": "Competência exigida no caminho Arquiteto de Dados Open Source: desenho de eventos, contratos de dados e consistência ponta a ponta."
+  },
   "items": [
     {
       "slug": "arquiteto-de-dados-open-source",

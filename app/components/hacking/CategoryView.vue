@@ -6,7 +6,16 @@ const props = defineProps<{
 }>()
 
 const { t } = useI18n()
+const localePath = useLocalePath()
 const { categories } = await useHackingCatalog()
+
+useHackingSeo({
+  title: `${props.category.title} · Hackarandu EdTech`,
+  description: props.category.description,
+  keywords: ['Apache Kafka', 'treinamento Apache Kafka', props.category.title, 'Open Source', 'Software Livre', 'Hackarandu EdTech'],
+  path: `/hacking/${props.category.slug.replace(/^hacking-/, '')}`,
+  linkKafka: true,
+})
 
 const demoItem = ref<HackingItem | null>(null)
 const demoOpen = ref(false)
@@ -37,6 +46,38 @@ function openNotify(item: HackingItem) {
 
     <div class="mx-auto max-w-7xl space-y-14 px-4 pt-10">
       <HackingCategoryNav :categories="categories" />
+
+      <SpotlightCard
+        v-if="props.category.relatedTraining"
+        from="rgba(255,255,255,0.08)"
+        :size="320"
+        class="rounded-2xl border border-white/15 bg-gradient-to-r from-white/[0.06] to-transparent"
+      >
+        <NuxtLink
+          :to="localePath(`/treinamentos/${props.category.relatedTraining.slug}`)"
+          class="relative flex flex-col gap-4 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-7"
+        >
+          <div class="space-y-2 sm:max-w-2xl">
+            <span class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-emerald-300">
+              <UIcon
+                name="lucide:terminal"
+                class="size-3.5"
+              />
+              {{ t('hacking.related_training') }} · {{ props.category.relatedTraining.label }}
+            </span>
+            <p class="text-sm leading-relaxed text-white/85">
+              {{ props.category.relatedTraining.callout }}
+            </p>
+          </div>
+          <span class="inline-flex shrink-0 items-center gap-2 rounded-md border border-white/20 bg-white/10 px-5 py-2.5 text-sm font-medium text-white transition hover:bg-white/15">
+            {{ t('hacking.view_training') }}
+            <UIcon
+              name="lucide:arrow-right"
+              class="size-4"
+            />
+          </span>
+        </NuxtLink>
+      </SpotlightCard>
 
       <section class="space-y-6">
         <div class="flex flex-wrap items-baseline justify-between gap-4">

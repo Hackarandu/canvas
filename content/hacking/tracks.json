@@ -10,6 +10,11 @@
     { "label": "Ritmo", "value": "8–12 semanas" },
     { "label": "Nível", "value": "Sênior / Arquiteto" }
   ],
+  "relatedTraining": {
+    "slug": "apache-kafka",
+    "label": "Apache Kafka em Produção",
+    "callout": "Base de streaming da trilha Engenharia de Dados em Escala · Lakehouse & Streaming: domine Kafka antes de encadear Flink, Iceberg e Trino."
+  },
   "items": [
     {
       "slug": "engenharia-de-dados-em-escala",

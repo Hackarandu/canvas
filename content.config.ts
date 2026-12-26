@@ -77,7 +77,52 @@ const commonHackingSchema = z.object({
       value: z.string().nonempty(),
     }),
   ),
+  relatedTraining: z
+    .object({
+      slug: z.string().nonempty(),
+      label: z.string().nonempty(),
+      callout: z.string().nonempty(),
+    })
+    .optional(),
   items: z.array(commonHackingItemSchema),
+})
+
+const commonTrainingSchema = z.object({
+  slug: z.string().nonempty(),
+  title: z.string().nonempty(),
+  technology: z.string().nonempty(),
+  kicker: z.string().nonempty(),
+  tagline: z.string().nonempty(),
+  description: z.string().nonempty(),
+  level: z.string().nonempty(),
+  duration: z.string().nonempty(),
+  pace: z.string().nonempty(),
+  format: z.string().nonempty(),
+  status: z.enum(['Disponível', 'Em Breve']),
+  categories: z.array(z.enum(hackingCategorySlugs)),
+  stack: z.array(z.string().nonempty()),
+  prerequisites: z.array(z.string().nonempty()),
+  outcomes: z.array(z.string().nonempty()),
+  modules: z.array(
+    z.object({
+      title: z.string().nonempty(),
+      hours: z.string().nonempty(),
+      summary: z.string().nonempty(),
+    }),
+  ),
+  demo: z.object({
+    title: z.string().nonempty(),
+    duration: z.string().nonempty(),
+    summary: z.string().nonempty(),
+    lab: z.string().nonempty(),
+    repo: z.string().url(),
+  }),
+  access: z.object({
+    plans: z.array(z.enum(['B2C', 'B2B', 'B2G'])),
+    note: z.string().nonempty(),
+    kitInex: z.boolean().optional(),
+  }),
+  featured: z.boolean().optional(),
 })
 
 const commonFaqSchema = z.object({
@@ -213,5 +258,10 @@ export const collections = {
     type: 'data',
     source: 'hacking/*.json',
     schema: commonHackingSchema,
+  }),
+  treinamentos: defineCollection({
+    type: 'data',
+    source: 'treinamentos/*.json',
+    schema: commonTrainingSchema,
   }),
 }

@@ -10,6 +10,11 @@
     { "label": "Ritmo", "value": "1–2 semanas intensivas" },
     { "label": "Case de referência", "value": "TJRN · 412h" }
   ],
+  "relatedTraining": {
+    "slug": "apache-kafka",
+    "label": "Apache Kafka em Produção",
+    "callout": "Aplicado ao Data Engineering Camp · Case TJRN: ingestão de fontes heterogêneas com CDC, rastreabilidade e operação on-premise."
+  },
   "items": [
     {
       "slug": "data-engineering-camp-tjrn",

@@ -28,7 +28,7 @@ const items = computed(() =>
       <div class="flex flex-col gap-2 pb-3 sm:flex-row sm:items-baseline sm:gap-4">
         <span class="font-mono text-xs text-white/70">{{ (item as { hours: string }).hours }}</span>
         <p class="text-sm leading-relaxed text-muted">
-          {{ item.content }}
+          <HackingLinkedText :text="(item as { content: string }).content" />
         </p>
       </div>
     </template>

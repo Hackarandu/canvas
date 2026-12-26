@@ -41,5 +41,11 @@
   "plans_b2b": "B2B · Équipes",
   "plans_b2b_desc": "Licences d'entreprise, sessions privées et plan d'autonomie pour les équipes d'ingénierie et de plateforme.",
   "plans_b2g": "B2G · Secteur public",
-  "plans_b2g_desc": "Abonnement récurrent, forfaits et sessions dédiées avec appui au Kit Inex (Loi n° 14.133/2021)."
+  "plans_b2g_desc": "Abonnement récurrent, forfaits et sessions dédiées avec appui au Kit Inex (Loi n° 14.133/2021).",
+  "kafka_training_title": "Formation Apache Kafka en Production",
+  "related_training": "Formation en vedette",
+  "view_training": "Ouvrir la formation",
+  "trainings_title": "Formations",
+  "trainings_subtitle": "Formations techniques approfondies par technologie Open Source, avec leçon de démonstration et accès B2C, B2B et B2G.",
+  "other_categories": "Disponible dans les divisions hacking"
 }

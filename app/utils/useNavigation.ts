@@ -30,6 +30,11 @@ export function getNavigation(where: Where): Record<string, Navigation> | [] {
           to: '/hacking',
           icon: 'lucide:terminal',
         },
+        treinamentos: {
+          name: 'Treinamentos',
+          to: '/treinamentos',
+          icon: 'lucide:graduation-cap',
+        },
         about: {
           name: 'About',
           to: '/about',

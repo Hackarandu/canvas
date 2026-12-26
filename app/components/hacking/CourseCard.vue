@@ -39,7 +39,7 @@ const extraStack = computed(() => Math.max(0, props.item.stack.length - visibleS
           {{ item.title }}
         </h3>
         <p class="text-sm leading-relaxed text-muted">
-          {{ item.tagline }}
+          <HackingLinkedText :text="item.tagline" />
         </p>
       </div>
 

@@ -10,6 +10,11 @@
     { "label": "Ritmo", "value": "Meio dia a 1 dia" },
     { "label": "Formato", "value": "Diagnóstico + laboratório" }
   ],
+  "relatedTraining": {
+    "slug": "apache-kafka",
+    "label": "Apache Kafka em Produção",
+    "callout": "Atalho cirúrgico para o gargalo mais comum em produção: lag de consumer, rebalanceamento e hot partition em cluster Kafka."
+  },
   "items": [
     {
       "slug": "postgres-clickhouse-tuning",

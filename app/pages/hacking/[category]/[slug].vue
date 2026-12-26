@@ -17,12 +17,30 @@ const item = getItem(categorySlug, String(route.params.slug))
 if (!item)
   throw createError({ statusCode: 404, statusMessage: t('hacking.not_found') })
 
-useSeoMeta({
+const backTo = computed(() => localePath(toHackingCategoryRoute(category.slug)))
+const kafkaTrainingTo = computed(() => localePath('/treinamentos/apache-kafka'))
+const mentionsKafka = computed(() =>
+  /apache kafka|\bkafka\b/i.test([
+    item.title,
+    item.tagline,
+    item.description,
+    ...item.stack,
+    ...item.prerequisites,
+    ...item.outcomes,
+    ...item.modules.flatMap(module => [module.title, module.summary]),
+    item.demo.title,
+    item.demo.summary,
+    item.demo.lab,
+  ].join(' ')),
+)
+
+useHackingSeo({
   title: `${item.title} · Hackarandu EdTech`,
   description: item.tagline,
+  keywords: [item.title, ...item.stack, 'formação Open Source', 'Software Livre', 'Hackarandu EdTech', ...(mentionsKafka.value ? ['Apache Kafka', 'treinamento Apache Kafka'] : [])],
+  path: `${toHackingCategoryRoute(category.slug)}/${item.slug}`,
+  linkKafka: mentionsKafka.value,
 })
-
-const backTo = computed(() => localePath(toHackingCategoryRoute(category.slug)))
 const demoOpen = ref(false)
 const notifyOpen = ref(false)
 
@@ -64,11 +82,11 @@ function openNotify() {
         </h1>
 
         <p class="max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
-          {{ item.tagline }}
+          <HackingLinkedText :text="item.tagline" />
         </p>
 
         <p class="max-w-3xl text-sm leading-relaxed text-muted">
-          {{ item.description }}
+          <HackingLinkedText :text="item.description" />
         </p>
 
         <div class="flex flex-wrap gap-3 pt-2">
@@ -135,7 +153,7 @@ function openNotify() {
                 name="lucide:check"
                 class="mt-0.5 size-4 shrink-0 text-emerald-400"
               />
-              {{ outcome }}
+              <HackingLinkedText :text="outcome" />
             </li>
           </ul>
         </section>
@@ -164,7 +182,7 @@ function openNotify() {
                 name="lucide:chevron-right"
                 class="mt-0.5 size-4 shrink-0 text-white/50"
               />
-              {{ prerequisite }}
+              <HackingLinkedText :text="prerequisite" />
             </li>
           </ul>
         </section>
@@ -207,7 +225,7 @@ function openNotify() {
                 {{ item.demo.title }}
               </h3>
               <p class="text-sm leading-relaxed text-white/80">
-                {{ item.demo.summary }}
+                <HackingLinkedText :text="item.demo.summary" />
               </p>
 
               <div class="rounded-xl border border-white/10 bg-white/[0.03] p-4">
@@ -215,7 +233,7 @@ function openNotify() {
                   {{ t('hacking.demo_lab') }}
                 </p>
                 <p class="text-sm leading-relaxed text-muted">
-                  {{ item.demo.lab }}
+                  <HackingLinkedText :text="item.demo.lab" />
                 </p>
               </div>
 
@@ -254,6 +272,30 @@ function openNotify() {
       </main>
 
       <aside class="space-y-4 lg:sticky lg:top-20 lg:self-start">
+        <NuxtLink
+          v-if="mentionsKafka"
+          :to="kafkaTrainingTo"
+          class="flex flex-col gap-2 rounded-2xl border border-emerald-400/30 bg-emerald-400/[0.07] p-5 transition hover:border-emerald-300/60 hover:bg-emerald-400/10"
+        >
+          <span class="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-widest text-emerald-300">
+            <UIcon
+              name="lucide:graduation-cap"
+              class="size-3.5"
+            />
+            {{ t('hacking.related_training') }}
+          </span>
+          <span class="text-sm font-medium text-white">
+            {{ t('hacking.kafka_training_title') }}
+          </span>
+          <span class="inline-flex items-center gap-1.5 font-mono text-[11px] text-emerald-200">
+            {{ t('hacking.view_training') }}
+            <UIcon
+              name="lucide:arrow-right"
+              class="size-3.5"
+            />
+          </span>
+        </NuxtLink>
+
         <div class="rounded-2xl border border-white/10 bg-zinc-950/90 p-6">
           <p class="font-mono text-[11px] uppercase tracking-widest text-muted">
             {{ t('hacking.subscription') }}

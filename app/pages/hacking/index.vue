@@ -5,9 +5,12 @@ const { t } = useI18n()
 const localePath = useLocalePath()
 const { categories, featuredItems } = await useHackingCatalog()
 
-useSeoMeta({
+useHackingSeo({
   title: 'Hackarandu EdTech · Formações Práticas em Open Source e Software Livre',
-  description: 'Trilhas, carreiras, imersões e cursos ultra rápidos em Open Source e Software Livre para profissionais sêniores. Aulas de demonstração e planos B2C, B2B e B2G.',
+  description: 'Trilhas, carreiras, imersões e cursos ultra rápidos em Open Source e Software Livre para profissionais sêniores. Aulas de demonstração e acesso B2C, B2B e B2G, incluindo Apache Kafka em Produção.',
+  keywords: ['Apache Kafka', 'treinamento Apache Kafka', 'formações Open Source', 'Software Livre', 'Hackarandu EdTech'],
+  path: '/hacking',
+  linkKafka: true,
 })
 
 const demoItem = ref<HackingItem | null>(null)
@@ -69,6 +72,16 @@ function openNotify(item: HackingItem | null) {
         <p class="mx-auto mt-3 max-w-3xl text-sm leading-relaxed text-white/80 sm:text-base">
           {{ t('hacking.proof_subtitle') }}
         </p>
+        <NuxtLink
+          :to="localePath('/treinamentos/apache-kafka')"
+          class="mt-5 inline-flex items-center gap-2 font-mono text-xs text-emerald-300 transition hover:text-emerald-200"
+        >
+          <UIcon
+            name="lucide:graduation-cap"
+            class="size-4"
+          />
+          {{ t('hacking.kafka_training_title') }} →
+        </NuxtLink>
       </section>
 
       <section class="space-y-6">
