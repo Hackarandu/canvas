@@ -65,5 +65,10 @@
   "all": "Todos",
   "requirements": "Requisitos",
   "materials": "Material entregue",
-  "materials_intro": "Serão disponibilizados os seguintes materiais aos alunos do treinamento:"
+  "materials_intro": "Serão disponibilizados os seguintes materiais aos alunos do treinamento:",
+  "pricing_title": "Valores",
+  "pricing_featured": "Recomendado",
+  "pricing_individual": "Valor Individual",
+  "pricing_carreira": "Assinatura Carreira",
+  "pricing_full": "Assinatura Full"
 }

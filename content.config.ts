@@ -105,6 +105,16 @@ const commonTrainingSchema = z.object({
   prerequisites: z.array(z.string().nonempty()),
   requirements: z.array(z.string().nonempty()).optional(),
   materials: z.array(z.string().nonempty()).optional(),
+  pricing: z.array(
+    z.object({
+      id: z.string().nonempty(),
+      price: z.string().nonempty(),
+      unit: z.string().nonempty().optional(),
+      period: z.string().nonempty().optional(),
+      highlight: z.boolean().optional(),
+      features: z.array(z.string().nonempty()),
+    }),
+  ).optional(),
   outcomes: z.array(z.string().nonempty()),
   modules: z.array(
     z.object({

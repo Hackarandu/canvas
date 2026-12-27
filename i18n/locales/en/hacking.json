@@ -65,5 +65,10 @@
   "all": "All",
   "requirements": "Requirements",
   "materials": "Materials",
-  "materials_intro": "The following materials will be provided to training participants:"
+  "materials_intro": "The following materials will be provided to training participants:",
+  "pricing_title": "Pricing",
+  "pricing_featured": "Recommended",
+  "pricing_individual": "Individual",
+  "pricing_carreira": "Career Subscription",
+  "pricing_full": "Full Subscription"
 }

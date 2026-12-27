@@ -65,5 +65,10 @@
   "all": "Tous",
   "requirements": "Prérequis techniques",
   "materials": "Matériel fourni",
-  "materials_intro": "Les matériaux suivants seront mis à disposition des participants à la formation :"
+  "materials_intro": "Les matériaux suivants seront mis à disposition des participants à la formation :",
+  "pricing_title": "Tarifs",
+  "pricing_featured": "Recommandé",
+  "pricing_individual": "Individuel",
+  "pricing_carreira": "Abonnement Carrière",
+  "pricing_full": "Abonnement Complet"
 }
