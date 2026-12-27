@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="Apache Kafka - Treinamento Hackarandu EdTech">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#050b08"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#34d399" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="75%" cy="20%" r="25%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.10"/>
+    </pattern>
+    <filter id="softShadow" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="kafkaGlow" x="-20%" y="-10%" width="140%" height="130%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="kafkaGrad" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#f4f4f5"/>
+      <stop offset="100%" stop-color="#a1a1aa"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect width="1200" height="720" fill="url(#glow)"/>
+  <rect width="1200" height="720" fill="url(#glow2)"/>
+  <rect width="1200" height="720" fill="url(#grid)"/>
+  <rect width="1200" height="720" fill="url(#dots)" opacity="0.35"/>
+
+  <!-- decorative rings / Hackarandu tech motif -->
+  <g transform="translate(600 340)" fill="none" stroke="#34d399" stroke-opacity="0.16">
+    <circle r="250" />
+    <circle r="250" stroke-dasharray="8 14" stroke-opacity="0.22"/>
+    <circle r="200" stroke="#ffffff" stroke-opacity="0.06"/>
+    <circle r="310" stroke="#ffffff" stroke-opacity="0.04"/>
+  </g>
+  <g transform="translate(600 340)" fill="none" stroke="#34d399" stroke-opacity="0.35">
+    <path d="M-250 0 L-210 0 M210 0 L250 0 M0 -250 L0 -210 M0 210 L0 250" stroke-width="1.5"/>
+    <path d="M-200 0 L-170 0 M170 0 L200 0 M0 -200 L0 -170 M0 170 L0 200" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
+  </g>
+  <!-- corner brackets -->
+  <g stroke="#34d399" stroke-opacity="0.55" stroke-width="2" fill="none" stroke-linecap="square">
+    <path d="M60 100 L60 60 L100 60"/>
+    <path d="M1100 60 L1140 60 L1140 100"/>
+    <path d="M60 620 L60 660 L100 660"/>
+    <path d="M1100 660 L1140 660 L1140 620"/>
+  </g>
+
+  <!-- top label -->
+  <g transform="translate(88 92)">
+    <rect x="0" y="-22" width="210" height="34" rx="4" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/>
+    <circle cx="18" cy="-5" r="4" fill="#34d399"/>
+    <text x="32" y="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#d4d4d8" letter-spacing="2.5">HACKARANDU EDTECH</text>
+  </g>
+
+  <!-- Kafka official mark (recolored for dark bg) -->
+  <g transform="translate(600 355) scale(0.82) translate(-128 -208)" filter="url(#softShadow)">
+    <!-- subtle glow behind -->
+    <ellipse cx="128" cy="210" rx="150" ry="170" fill="#34d399" fill-opacity="0.06"/>
+    <path d="M201.816 230.216c-16.186 0-30.697 7.171-40.634 18.461l-25.463-18.026c2.703-7.442 4.255-15.433 4.255-23.797 0-8.219-1.498-16.076-4.112-23.408l25.406-17.835c9.936 11.233 24.409 18.365 40.548 18.365 29.875 0 54.184-24.305 54.184-54.184 0-29.879-24.309-54.184-54.184-54.184-29.875 0-54.184 24.305-54.184 54.184 0 5.348.808 10.505 2.258 15.389l-25.423 17.844c-10.62-13.175-25.911-22.374-43.333-25.182v-30.64c24.544-5.155 43.037-26.962 43.037-53.019C124.171 24.305 99.862 0 69.987 0 40.112 0 15.803 24.305 15.803 54.184c0 25.708 18.014 47.246 42.067 52.769v31.038C25.044 143.753 0 172.401 0 206.854c0 34.621 25.292 63.374 58.355 68.94v32.774c-24.299 5.341-42.552 27.011-42.552 52.894 0 29.879 24.309 54.184 54.184 54.184 29.875 0 54.184-24.305 54.184-54.184 0-25.883-18.253-47.553-42.552-52.894v-32.775a69.965 69.965 0 0 0 42.6-24.776l25.633 18.143c-1.423 4.84-2.22 9.946-2.22 15.24 0 29.879 24.309 54.184 54.184 54.184 29.875 0 54.184-24.305 54.184-54.184 0-29.879-24.309-54.184-54.184-54.184zm0-126.695c14.487 0 26.27 11.788 26.27 26.271s-11.783 26.27-26.27 26.27-26.27-11.787-26.27-26.27c0-14.483 11.783-26.271 26.27-26.271zm-158.1-49.337c0-14.483 11.784-26.27 26.271-26.27s26.27 11.787 26.27 26.27c0 14.483-11.783 26.27-26.27 26.27s-26.271-11.787-26.271-26.27zm52.541 307.278c0 14.483-11.783 26.27-26.27 26.27s-26.271-11.787-26.271-26.27c0-14.483 11.784-26.27 26.271-26.27s26.27 11.787 26.27 26.27zm-26.272-117.97c-20.205 0-36.642-16.434-36.642-36.638 0-20.205 16.437-36.642 36.642-36.642 20.204 0 36.641 16.437 36.641 36.642 0 20.204-16.437 36.638-36.641 36.638zm131.831 67.179c-14.487 0-26.27-11.788-26.27-26.271s11.783-26.27 26.27-26.27 26.27 11.787 26.27 26.27c0 14.483-11.783 26.271-26.27 26.271z" fill="url(#kafkaGrad)"/>
+    <!-- emerald node accents -->
+    <circle cx="201.816" cy="129.792" r="26.27" fill="none" stroke="#34d399" stroke-opacity="0.35" stroke-width="2"/>
+    <circle cx="69.987" cy="54.184" r="26.27" fill="none" stroke="#34d399" stroke-opacity="0.25" stroke-width="2"/>
+    <circle cx="69.986" cy="361.462" r="26.27" fill="none" stroke="#34d399" stroke-opacity="0.25" stroke-width="2"/>
+    <circle cx="201.816" cy="284.4" r="26.27" fill="none" stroke="#34d399" stroke-opacity="0.35" stroke-width="2"/>
+    <circle cx="69.987" cy="206.854" r="36.64" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="2.5"/>
+  </g>
+
+  <!-- Title -->
+  <text x="600" y="590" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#f5f5f5" font-style="italic">Apache Kafka</text>
+  <text x="600" y="632" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#a1a1aa" letter-spacing="6">ARQUITETURA · OPERAÇÃO · TUNING</text>
+
+  <!-- accent line -->
+  <rect x="300" y="658" width="600" height="2" rx="1" fill="url(#accentLine)"/>
+
+  <!-- bottom meta -->
+  <text x="88" y="676" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#71717a" letter-spacing="2">OPEN SOURCE · SOFTWARE LIVRE</text>
+  <text x="1112" y="676" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#71717a" letter-spacing="2">hackarandu.com</text>
+</svg>

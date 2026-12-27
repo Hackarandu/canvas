@@ -94,6 +94,7 @@ const commonTrainingSchema = z.object({
   kicker: z.string().nonempty(),
   tagline: z.string().nonempty(),
   description: z.string().nonempty(),
+  image: z.string().nonempty().optional(),
   level: z.string().nonempty(),
   duration: z.string().nonempty(),
   pace: z.string().nonempty(),

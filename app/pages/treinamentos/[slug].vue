@@ -46,67 +46,88 @@ const notifyOpen = ref(false)
 <template>
   <div class="pb-16">
     <section class="relative overflow-hidden border-b border-white/5 px-4 pb-12 pt-10 sm:pb-16 sm:pt-14">
-      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_-10%,rgba(255,255,255,0.12),transparent_60%)]" />
+      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_-10%,rgba(52,211,153,0.10),transparent_55%)]" />
+      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_80%_20%,rgba(255,255,255,0.08),transparent_45%)]" />
 
-      <div class="relative mx-auto max-w-5xl space-y-6">
-        <NuxtLink
-          :to="localePath('/treinamentos')"
-          class="inline-flex items-center gap-2 font-mono text-xs text-muted transition hover:text-white"
-        >
-          <UIcon
-            name="lucide:arrow-left"
-            class="size-3.5"
-          />
-          {{ t('hacking.trainings_title') }}
-        </NuxtLink>
-
-        <div class="flex flex-wrap items-center gap-3">
-          <span class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-muted">
+      <div class="relative mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
+        <div class="space-y-6">
+          <NuxtLink
+            :to="localePath('/treinamentos')"
+            class="inline-flex items-center gap-2 font-mono text-xs text-muted transition hover:text-white"
+          >
             <UIcon
-              name="lucide:graduation-cap"
-              class="size-4 text-white/70"
+              name="lucide:arrow-left"
+              class="size-3.5"
             />
-            {{ training.kicker }}
-          </span>
-          <HackingStatusBadge :status="training.status" />
+            {{ t('hacking.trainings_title') }}
+          </NuxtLink>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-muted">
+              <UIcon
+                name="lucide:graduation-cap"
+                class="size-4 text-emerald-400/80"
+              />
+              {{ training.kicker }}
+            </span>
+            <HackingStatusBadge :status="training.status" />
+          </div>
+
+          <h1 class="font-newsreader text-4xl italic leading-[1.1] text-white-shadow sm:text-6xl">
+            {{ training.title }}
+          </h1>
+
+          <p class="max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
+            {{ training.tagline }}
+          </p>
+
+          <p class="max-w-3xl text-sm leading-relaxed text-muted">
+            {{ training.description }}
+          </p>
+
+          <div class="flex flex-wrap gap-3 pt-2">
+            <button
+              type="button"
+              class="inline-flex items-center gap-2 rounded-md border border-white/20 bg-white/10 px-6 py-2.5 text-sm font-medium text-white transition hover:bg-white/15"
+              @click="demoOpen = true"
+            >
+              <UIcon
+                name="lucide:play-circle"
+                class="size-4"
+              />
+              {{ t('hacking.watch_demo') }} · {{ training.demo.duration }}
+            </button>
+
+            <button
+              type="button"
+              class="inline-flex items-center gap-2 rounded-md border border-white/10 px-6 py-2.5 text-sm text-white/80 transition hover:border-white/25 hover:text-white"
+              @click="notifyOpen = true"
+            >
+              <UIcon
+                name="lucide:bell"
+                class="size-4"
+              />
+              {{ training.status === 'Disponível' ? t('hacking.request_access') : t('hacking.notify_me') }}
+            </button>
+          </div>
         </div>
 
-        <h1 class="font-newsreader text-4xl italic leading-[1.1] text-white-shadow sm:text-6xl">
-          {{ training.title }}
-        </h1>
-
-        <p class="max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
-          {{ training.tagline }}
-        </p>
-
-        <p class="max-w-3xl text-sm leading-relaxed text-muted">
-          {{ training.description }}
-        </p>
-
-        <div class="flex flex-wrap gap-3 pt-2">
-          <button
-            type="button"
-            class="inline-flex items-center gap-2 rounded-md border border-white/20 bg-white/10 px-6 py-2.5 text-sm font-medium text-white transition hover:bg-white/15"
-            @click="demoOpen = true"
-          >
-            <UIcon
-              name="lucide:play-circle"
-              class="size-4"
-            />
-            {{ t('hacking.watch_demo') }} · {{ training.demo.duration }}
-          </button>
-
-          <button
-            type="button"
-            class="inline-flex items-center gap-2 rounded-md border border-white/10 px-6 py-2.5 text-sm text-white/80 transition hover:border-white/25 hover:text-white"
-            @click="notifyOpen = true"
-          >
-            <UIcon
-              name="lucide:bell"
-              class="size-4"
-            />
-            {{ training.status === 'Disponível' ? t('hacking.request_access') : t('hacking.notify_me') }}
-          </button>
+        <div
+          v-if="training.image"
+          class="relative mx-auto w-full max-w-[680px] lg:ml-auto"
+        >
+          <div class="absolute -inset-4 rounded-[2rem] bg-emerald-500/10 blur-3xl" />
+          <div class="relative overflow-hidden rounded-2xl border border-white/10 bg-zinc-950/70 shadow-2xl shadow-black/40 ring-1 ring-white/5">
+            <div class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-emerald-400/60 to-transparent" />
+            <img
+              :src="training.image"
+              :alt="`${training.technology} — Hackarandu EdTech`"
+              class="block h-auto w-full"
+              loading="eager"
+              decoding="async"
+            >
+            <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(255,255,255,0.06),transparent_60%)]" />
+          </div>
         </div>
       </div>
     </section>

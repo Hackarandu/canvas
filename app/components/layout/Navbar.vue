@@ -13,7 +13,7 @@ const localePath = useLocalePath()
 </script>
 
 <template>
-  <div class="mx-auto my-2 flex w-full items-center justify-center">
+  <div class="mx-auto my-2 flex w-full items-center justify-center sm:top-[10px]">
     <header class="rounded-full">
       <SpotlightButton
         rounded

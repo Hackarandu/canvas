@@ -5,6 +5,7 @@
   "kicker": "Treinamento 01 · Streaming Distribuído",
   "tagline": "Do desenho de tópicos e particionamento à recuperação de broker sob carga — sem POC de brinquedo.",
   "description": "Treinamento hands-on de nível sênior para quem já roda ou vai operar Apache Kafka em ambiente crítico de Open Source. Trabalhamos sobre um cluster real com replicação, idempotência, transações, Schema Registry, connectores CDC e backpressure, com foco nas decisões que sustentam SLA em produção e na autonomia da equipe para diagnosticar incidentes sem depender de consultoria.",
+  "image": "/assets/treinamento-apache-kafka-hackarandu.svg",
   "level": "Sênior / Arquiteto / SRE de Dados",
   "duration": "24h",
   "pace": "3 dias intensivos · 8h/dia",
