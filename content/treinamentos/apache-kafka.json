@@ -32,9 +32,14 @@
     "JMX"
   ],
   "prerequisites": [
-    "Conhecimentos básicos de Linux e linha de comando",
-    "Noções de programação (Java ou Python)",
-    "Noções de redes e sistemas distribuídos"
+    "Conhecimento Básico em comandos Bash Shell/Linux.",
+    "Conhecimento básico de Java.",
+    "Conhecimento em Java IDE (Eclipse, IntelliJ ou NetBeans)."
+  ],
+  "requirements": [
+    "Todos os participantes devem trazer um notebook para realizar as atividades práticas.",
+    "O Computador deve estar com acesso de administrador para possibilitar instalações de aplicativos e acesso a Internet.",
+    "Para turmas In-Company não trabalhamos com limite de participantes para os treinamentos, orientamos que as turmas sejam de até 12 alunos para um melhor desempenho."
   ],
   "outcomes": [
     "Compreender streaming, eventos, CDC e o papel do Apache Kafka no ecossistema de dados",

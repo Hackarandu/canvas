@@ -232,6 +232,28 @@ const notifyOpen = ref(false)
           </ul>
         </section>
 
+        <section
+          v-if="training.requirements?.length"
+          class="space-y-4"
+        >
+          <h2 class="font-newsreader text-3xl italic text-white-shadow">
+            {{ t('hacking.requirements') }}
+          </h2>
+          <ul class="space-y-2.5">
+            <li
+              v-for="requirement in training.requirements"
+              :key="requirement"
+              class="flex items-start gap-3 text-sm leading-relaxed text-muted"
+            >
+              <UIcon
+                name="lucide:chevron-right"
+                class="mt-0.5 size-4 shrink-0 text-white/50"
+              />
+              {{ requirement }}
+            </li>
+          </ul>
+        </section>
+
         <section class="space-y-4">
           <h2 class="font-newsreader text-3xl italic text-white-shadow">
             {{ t('hacking.stack') }}

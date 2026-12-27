@@ -103,6 +103,7 @@ const commonTrainingSchema = z.object({
   categories: z.array(z.enum(hackingCategorySlugs)),
   stack: z.array(z.string().nonempty()),
   prerequisites: z.array(z.string().nonempty()),
+  requirements: z.array(z.string().nonempty()).optional(),
   outcomes: z.array(z.string().nonempty()),
   modules: z.array(
     z.object({
