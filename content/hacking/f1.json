@@ -6,15 +6,19 @@
   "description": "Formatos de 4 a 8 horas, sem teoria introdutória: um problema concreto, diagnóstico ao vivo, ajuste aplicado e validação com carga. Para o profissional sênior que precisa de uma resposta técnica objetiva sem abrir uma trilha de 100 horas.",
   "icon": "lucide:zap",
   "stats": [
-    { "label": "Carga por módulo", "value": "4–8h" },
-    { "label": "Ritmo", "value": "Meio dia a 1 dia" },
-    { "label": "Formato", "value": "Diagnóstico + laboratório" }
+    {
+      "label": "Carga por módulo",
+      "value": "4–8h"
+    },
+    {
+      "label": "Ritmo",
+      "value": "Meio dia a 1 dia"
+    },
+    {
+      "label": "Formato",
+      "value": "Diagnóstico + laboratório"
+    }
   ],
-  "relatedTraining": {
-    "slug": "apache-kafka",
-    "label": "Apache Kafka em Produção",
-    "callout": "Atalho cirúrgico para o gargalo mais comum em produção: lag de consumer, rebalanceamento e hot partition em cluster Kafka."
-  },
   "items": [
     {
       "slug": "postgres-clickhouse-tuning",
@@ -27,7 +31,13 @@
       "pace": "1 dia · 6h",
       "format": "Diagnóstico ao vivo + laboratório com carga sintética",
       "status": "Em Breve",
-      "stack": ["PostgreSQL", "ClickHouse", "pg_stat_statements", "EXPLAIN ANALYZE", "Grafana"],
+      "stack": [
+        "PostgreSQL",
+        "ClickHouse",
+        "pg_stat_statements",
+        "EXPLAIN ANALYZE",
+        "Grafana"
+      ],
       "prerequisites": [
         "Experiência operando PostgreSQL ou ClickHouse em produção",
         "Domínio de SQL e noções de índices e armazenamento"
@@ -38,9 +48,21 @@
         "Dimensionar ordenação, particionamento e compressão no ClickHouse por padrão de consulta"
       ],
       "modules": [
-        { "title": "Diagnóstico de PostgreSQL sob carga", "hours": "2h", "summary": "pg_stat_statements, EXPLAIN (BUFFERS, ANALYZE), índices e autovacuum." },
-        { "title": "ClickHouse: chave de ordenação e partições", "hours": "2h", "summary": "Merge tree, cardinality, compressão e custo por query." },
-        { "title": "Correção aplicada + checklist de produção", "hours": "2h", "summary": "Aplicação guiada com validação de antes/depois e plano de monitoramento." }
+        {
+          "title": "Diagnóstico de PostgreSQL sob carga",
+          "hours": "2h",
+          "summary": "pg_stat_statements, EXPLAIN (BUFFERS, ANALYZE), índices e autovacuum."
+        },
+        {
+          "title": "ClickHouse: chave de ordenação e partições",
+          "hours": "2h",
+          "summary": "Merge tree, cardinality, compressão e custo por query."
+        },
+        {
+          "title": "Correção aplicada + checklist de produção",
+          "hours": "2h",
+          "summary": "Aplicação guiada com validação de antes/depois e plano de monitoramento."
+        }
       ],
       "demo": {
         "title": "De 12s para 180ms: lendo um plano de execução sem achismo",
@@ -50,7 +72,11 @@
         "repo": "https://github.com/ambientelivre/hackarandu-demo-f1-tuning"
       },
       "access": {
-        "plans": ["B2C", "B2B", "B2G"],
+        "plans": [
+          "B2C",
+          "B2B",
+          "B2G"
+        ],
         "note": "Pré-lançamento: avise-me para receber a aula demo e acesso prioritário à primeira turma.",
         "kitInex": false
       },
@@ -67,7 +93,14 @@
       "pace": "Meio dia · 4h",
       "format": "Laboratório de incidente + calibração de alertas",
       "status": "Em Breve",
-      "stack": ["Prometheus", "Grafana", "Loki", "Tempo", "Kubernetes", "OpenTelemetry"],
+      "stack": [
+        "Prometheus",
+        "Grafana",
+        "Loki",
+        "Tempo",
+        "Kubernetes",
+        "OpenTelemetry"
+      ],
       "prerequisites": [
         "Serviços containerizados rodando em Kubernetes ou Docker",
         "Familiaridade com métricas e logs estruturados"
@@ -78,9 +111,21 @@
         "Reduzir ruído de alertas com Labels, Recording Rules e agrupamento no Alertmanager"
       ],
       "modules": [
-        { "title": "Sinais essenciais e instrumentação OpenTelemetry", "hours": "1h30", "summary": "Métricas RED/USE, traces e logs correlacionados." },
-        { "title": "SLO, burn rate e Alertmanager", "hours": "1h30", "summary": "Do sintoma ao alerta acionável, sem fadiga de plantão." },
-        { "title": "Exercício de incidente e calibração", "hours": "1h", "summary": "Injeção de latência, diagnóstico guiado e ajuste de dashboards." }
+        {
+          "title": "Sinais essenciais e instrumentação OpenTelemetry",
+          "hours": "1h30",
+          "summary": "Métricas RED/USE, traces e logs correlacionados."
+        },
+        {
+          "title": "SLO, burn rate e Alertmanager",
+          "hours": "1h30",
+          "summary": "Do sintoma ao alerta acionável, sem fadiga de plantão."
+        },
+        {
+          "title": "Exercício de incidente e calibração",
+          "hours": "1h",
+          "summary": "Injeção de latência, diagnóstico guiado e ajuste de dashboards."
+        }
       ],
       "demo": {
         "title": "Do alerta à causa em 8 minutos com trace + log + métrica",
@@ -90,7 +135,11 @@
         "repo": "https://github.com/ambientelivre/hackarandu-demo-f1-observability"
       },
       "access": {
-        "plans": ["B2C", "B2B", "B2G"],
+        "plans": [
+          "B2C",
+          "B2B",
+          "B2G"
+        ],
         "note": "Pré-lançamento; disponível também como sessão fechada para equipes de SRE via B2B ou Kit Inex.",
         "kitInex": true
       },

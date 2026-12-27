@@ -11,7 +11,7 @@
   "pace": "3 dias intensivos · 8h/dia",
   "format": "Laboratório remoto + simulação de incidente + code review",
   "status": "Disponível",
-  "categories": ["hacking-tracks", "hacking-career", "hacking-camp", "hacking-f1"],
+  "categories": ["hacking-tracks", "hacking-career", "hacking-camp"],
   "stack": ["Apache Kafka", "Apache Flink", "Apache ZooKeeper", "KRaft", "Schema Registry", "Kafka Connect", "Debezium", "Apache Iceberg", "Prometheus", "Grafana"],
   "prerequisites": [
     "Experiência com sistemas distribuídos, filas ou pipelines de dados em produção",
