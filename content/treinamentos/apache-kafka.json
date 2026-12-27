@@ -1,66 +1,115 @@
 {
   "slug": "apache-kafka",
-  "title": "Apache Kafka em Produção · Arquitetura, Operação e Tuning",
+  "title": "Apache Kafka",
   "technology": "Apache Kafka",
-  "kicker": "Treinamento 01 · Streaming Distribuído",
-  "tagline": "Do desenho de tópicos e particionamento à recuperação de broker sob carga — sem POC de brinquedo.",
-  "description": "Treinamento hands-on de nível sênior para quem já roda ou vai operar Apache Kafka em ambiente crítico de Open Source. Trabalhamos sobre um cluster real com replicação, idempotência, transações, Schema Registry, connectores CDC e backpressure, com foco nas decisões que sustentam SLA em produção e na autonomia da equipe para diagnosticar incidentes sem depender de consultoria.",
+  "kicker": "Treinamento · Streaming Distribuído",
+  "tagline": "Do conceitual ao cluster em produção: streaming, arquitetura, APIs e operação do Apache Kafka.",
+  "description": "Treinamento hands-on sobre Apache Kafka cobrindo fundamentos de streaming e eventos, instalação, modelo de dados, arquitetura, producers/consumers, integração com aplicações, operação de cluster e tópicos avançados de segurança e monitoramento.",
   "image": "/assets/treinamento-apache-kafka-hackarandu.svg",
-  "level": "Sênior / Arquiteto / SRE de Dados",
-  "duration": "24h",
-  "pace": "3 dias intensivos · 8h/dia",
-  "format": "Laboratório remoto + simulação de incidente + code review",
+  "level": "Profissional de TI / Desenvolvedor / Arquiteto / SRE",
+  "duration": "32h",
+  "pace": "4 dias · 8h/dia",
+  "format": "Aulas práticas + laboratório",
   "status": "Disponível",
-  "categories": ["hacking-tracks", "hacking-career", "hacking-camp"],
-  "stack": ["Apache Kafka", "Apache Flink", "Apache ZooKeeper", "KRaft", "Schema Registry", "Kafka Connect", "Debezium", "Apache Iceberg", "Prometheus", "Grafana"],
+  "categories": [
+    "hacking-tracks",
+    "hacking-career",
+    "hacking-camp"
+  ],
+  "stack": [
+    "Apache Kafka",
+    "Java",
+    "Python",
+    "Zookeeper",
+    "KRaft",
+    "Schema Registry",
+    "Kafka Connect",
+    "Kafka Streams",
+    "ksqlDB",
+    "Docker",
+    "Kubernetes",
+    "Prometheus",
+    "JMX"
+  ],
   "prerequisites": [
-    "Experiência com sistemas distribuídos, filas ou pipelines de dados em produção",
-    "Domínio de Linux, rede TCP/IP, Docker e uma linguagem de runtime (Java, Python ou Scala)",
-    "Noções de SQL e modelagem de eventos"
+    "Conhecimentos básicos de Linux e linha de comando",
+    "Noções de programação (Java ou Python)",
+    "Noções de redes e sistemas distribuídos"
   ],
   "outcomes": [
-    "Dimensionar partições, réplicas e retenção por perfil de carga e requisito de ordenação",
-    "Operar cluster KRaft com garantias de idempotência, exactly-once e recuperação controlada de broker",
-    "Diagnosticar lag de consumer, rebalanceamento, hot partition e pressão de disco sob incidente",
-    "Integrar CDC com Debezium e Schema Registry e publicar em camada analítica Iceberg"
+    "Compreender streaming, eventos, CDC e o papel do Apache Kafka no ecossistema de dados",
+    "Instalar, configurar e operar o Kafka em ambiente local e em cluster",
+    "Desenvolver producers e consumers em Java e Python, com controle de offsets e grupos",
+    "Modelar dados com serialização, Avro/JSON, Schema Registry e boas práticas de tópicos/partições",
+    "Integrar Kafka com aplicações usando Connect, REST Proxy, Streams, ksqlDB e pipelines",
+    "Administrar cluster com replicação, particionamento, segurança e monitoramento"
   ],
   "modules": [
     {
-      "title": "Arquitetura do cluster: KRaft, partições e replicação",
-      "hours": "5h",
-      "summary": "Controller quorum, ISR, eleição de líder, modelo de armazenamento em disco e dimensionamento de partições por throughput e ordenação."
+      "title": "Conceitual",
+      "hours": "4h",
+      "summary": "Streaming; Stream x Batch; eventos; dados distribuídos; real-time stream; CDC (Change Data Capture); projeto Apache Kafka; história; Apache Software Foundation; Kafka x RabbitMQ x Spark Stream x Flink Stream; licenciamento (Free Software x Open Source); motivações; empresas usando Kafka no mundo e no Brasil; versões; Confluent Platform; comunidade; livros, sites, documentação e referências."
     },
     {
-      "title": "Produtores e consumidores: garantias e semântica",
-      "hours": "5h",
-      "summary": "Acks, idempotência, transações, offsets, consumer groups, rebalanceamento cooperativo e controle de backpressure."
+      "title": "Instalação do Kafka",
+      "hours": "2h",
+      "summary": "Pré-requisitos; instalando Java/JDK; instalando e rodando o Kafka; configurações iniciais do Kafka."
     },
     {
-      "title": "Schema Registry, Connect e CDC com Debezium",
-      "hours": "5h",
-      "summary": "Evolução compatível de schema, conectores de origem e sumidouro, captura de mudanças de PostgreSQL e entrega em Apache Iceberg."
-    },
-    {
-      "title": "Observabilidade, tuning e resposta a incidente",
-      "hours": "6h",
-      "summary": "Métricas Prometheus, Grafana, lag por partição, compressão, retenção, quotas, substituição de disco e exercício de perda de broker."
-    },
-    {
-      "title": "Projeto final: plataforma de eventos defendida em revisão técnica",
+      "title": "Fundamentos do Kafka",
       "hours": "3h",
-      "summary": "Desenho ponta a ponta com restrições de infraestrutura on-premise, plano de capacidade e runbook de operação."
+      "summary": "Producer; Kafka Brokers; local storage; tempo de retenção; política de retenção; poll; Kafka Consumers; mensagens; tópicos; particionamentos; segmentos; log."
+    },
+    {
+      "title": "Kafka Data Model",
+      "hours": "3h",
+      "summary": "Registro; headers; chave; hash; valor; timestamp; tipos de dados; serialização de dados; Avro, JSON; metadata (Schema)."
+    },
+    {
+      "title": "Arquitetura do Apache Kafka",
+      "hours": "3h",
+      "summary": "Kafka Commit Log; replicação e alta disponibilidade; particionamento e Consumer Groups para escalabilidade."
+    },
+    {
+      "title": "Kafka Producers",
+      "hours": "3h",
+      "summary": "Producers design; desenvolvendo producers em Java; configurações; criando producers; enviando dados; desenvolvendo producers em Python; producers via REST; producers via linha de comando; producer cache."
+    },
+    {
+      "title": "Kafka Consumers",
+      "hours": "3h",
+      "summary": "Desenvolvendo consumers em Java; consumer.properties; consumer pull; consumer offset; consumer group; leader e follower; consumer rebalances."
+    },
+    {
+      "title": "Integrando o Kafka com suas Aplicações",
+      "hours": "6h",
+      "summary": "REST Proxy; Schema Registry; Kafka Connect; KStreams x KTables; Kafka Connect API; Kafka Pipeline; Kafka Stream; criando streams; criando tabelas; Kafka Stream API; Kafka Streams Data Types; DSL stateless operations, aggregation, windowed aggregation, join; filter, map, join, aggregate; subscribe, poll, send, flush; ksqlDB; Kafka SQL; KSQL interagindo com Apache Kafka; microserviços; continuous queries; continuous transformations; Kafka e Pentaho Data Integration; importação e exportação de dados; source e sinks; Kafka Java Application; Kafka Hadoop Consumer API."
+    },
+    {
+      "title": "Kafka Cluster",
+      "hours": "3h",
+      "summary": "Zookeeper; fator de replicação; estratégias de particionamento; particionamentos customizados; liderança de partições; load balancing; testando o cluster; CLI tools; expandindo seu cluster; incrementando o fator de replicação."
+    },
+    {
+      "title": "Tópicos Avançados",
+      "hours": "2h",
+      "summary": "Kafka com Docker e Kubernetes; deploy com arquivo WAR; scalable data pipeline; log compactado; segurança; autenticação e autorização; criptografia; monitoramento com JMX."
     }
   ],
   "demo": {
-    "title": "Broker fora do ar: reeleição de líder e lag sem perder mensagem",
+    "title": "Apache Kafka na prática: produção e consumo de eventos",
     "duration": "18 min",
-    "summary": "Aula de degustação com cluster KRaft de três brokers, producer idempotente e consumidor transacional; derrubamos um broker ao vivo, acompanhamos a eleição de líder e validamos zero perda com verificação de offsets.",
-    "lab": "Docker Compose com três brokers KRaft, Schema Registry, Kafka Connect, Debezium, Prometheus e Grafana; roteiro de injeção de falha e dataset de eventos sintéticos.",
+    "summary": "Aula de degustação com ambiente Kafka, producer e consumer em ação, mostrando fluxo de mensagens, tópicos e consumo em grupo.",
+    "lab": "Ambiente com Apache Kafka, producer/consumer de exemplo e roteiro guiado para publicação e consumo de eventos.",
     "repo": "https://github.com/ambientelivre/hackarandu-demo-apache-kafka"
   },
   "access": {
-    "plans": ["B2C", "B2B", "B2G"],
-    "note": "Aula de demonstração aberta antes da matrícula. Compra individual, assentos para equipes ou turma fechada com transferência de conhecimento e Kit Inex para o setor público.",
+    "plans": [
+      "B2C",
+      "B2B",
+      "B2G"
+    ],
+    "note": "Aula de demonstração aberta antes da matrícula. Compra individual, assentos para equipes ou turma fechada.",
     "kitInex": true
   },
   "featured": true
