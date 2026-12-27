@@ -63,5 +63,7 @@
   "type_training": "Treinamento",
   "type_program": "Formação",
   "all": "Todos",
-  "requirements": "Requisitos"
+  "requirements": "Requisitos",
+  "materials": "Material entregue",
+  "materials_intro": "Serão disponibilizados os seguintes materiais aos alunos do treinamento:"
 }

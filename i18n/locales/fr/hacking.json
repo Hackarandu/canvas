@@ -63,5 +63,7 @@
   "type_training": "Formation",
   "type_program": "Programme",
   "all": "Tous",
-  "requirements": "Prérequis techniques"
+  "requirements": "Prérequis techniques",
+  "materials": "Matériel fourni",
+  "materials_intro": "Les matériaux suivants seront mis à disposition des participants à la formation :"
 }

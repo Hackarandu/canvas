@@ -184,6 +184,31 @@ const notifyOpen = ref(false)
           </div>
         </section>
 
+        <section
+          v-if="training.materials?.length"
+          class="space-y-4"
+        >
+          <h2 class="font-newsreader text-3xl italic text-white-shadow">
+            {{ t('hacking.materials') }}
+          </h2>
+          <p class="text-sm leading-relaxed text-muted">
+            {{ t('hacking.materials_intro') }}
+          </p>
+          <ul class="grid gap-3 sm:grid-cols-2">
+            <li
+              v-for="material in training.materials"
+              :key="material"
+              class="flex items-start gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm leading-relaxed text-white/80"
+            >
+              <UIcon
+                name="lucide:file-check-2"
+                class="mt-0.5 size-4 shrink-0 text-emerald-400"
+              />
+              {{ material }}
+            </li>
+          </ul>
+        </section>
+
         <section class="space-y-4">
           <h2 class="font-newsreader text-3xl italic text-white-shadow">
             {{ t('hacking.outcomes') }}

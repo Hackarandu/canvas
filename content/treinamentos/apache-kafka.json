@@ -41,6 +41,14 @@
     "O Computador deve estar com acesso de administrador para possibilitar instalações de aplicativos e acesso a Internet.",
     "Para turmas In-Company não trabalhamos com limite de participantes para os treinamentos, orientamos que as turmas sejam de até 12 alunos para um melhor desempenho."
   ],
+  "materials": [
+    "Todos os softwares Apache Kafka e acessórios na sua última versão estável.",
+    "Material próprio em Português do Brasil.",
+    "Apresentações (slides do treinamento) desenvolvidas pela equipe Ambiente Livre.",
+    "Apostilas digitais dos softwares desenvolvidas pela Ambiente Livre.",
+    "Apostilas com exercícios práticos desenvolvidos no treinamento.",
+    "Materiais e documentações complementares desenvolvido pela Comunidade Open Source Mundial."
+  ],
   "outcomes": [
     "Compreender streaming, eventos, CDC e o papel do Apache Kafka no ecossistema de dados",
     "Instalar, configurar e operar o Kafka em ambiente local e em cluster",

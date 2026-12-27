@@ -63,5 +63,7 @@
   "type_training": "Training",
   "type_program": "Program",
   "all": "All",
-  "requirements": "Requirements"
+  "requirements": "Requirements",
+  "materials": "Materials",
+  "materials_intro": "The following materials will be provided to training participants:"
 }

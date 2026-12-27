@@ -104,6 +104,7 @@ const commonTrainingSchema = z.object({
   stack: z.array(z.string().nonempty()),
   prerequisites: z.array(z.string().nonempty()),
   requirements: z.array(z.string().nonempty()).optional(),
+  materials: z.array(z.string().nonempty()).optional(),
   outcomes: z.array(z.string().nonempty()),
   modules: z.array(
     z.object({
