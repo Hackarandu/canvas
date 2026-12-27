@@ -176,13 +176,9 @@ function openNotify(item: HackingItem | null) {
 
       <section class="space-y-6">
         <h2 class="font-newsreader text-3xl italic text-white-shadow sm:text-4xl">
-          {{ t('hacking.plans_title') }}
+          {{ t('hacking.pricing_title') }}
         </h2>
-        <div class="grid gap-4 md:grid-cols-3">
-          <HackingPricingCard plan="B2C" />
-          <HackingPricingCard plan="B2B" />
-          <HackingPricingCard plan="B2G" />
-        </div>
+        <HackingPricingTiers />
       </section>
     </div>
 
