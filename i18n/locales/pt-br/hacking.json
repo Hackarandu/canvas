@@ -47,5 +47,20 @@
   "view_training": "Abrir treinamento",
   "trainings_title": "Treinamentos",
   "trainings_subtitle": "Formações técnicas aprofundadas por tecnologia Open Source, com aula de demonstração e acesso B2C, B2B e B2G.",
-  "other_categories": "Presente nas categorias de hacking"
+  "other_categories": "Presente nas categorias de hacking",
+  "catalog_title": "Catálogo completo",
+  "catalog_subtitle": "Explore todas as formações e treinamentos Hackarandu. Filtre por produto, área de interesse, nível e tecnologia.",
+  "search_placeholder": "Buscar por nome, tecnologia ou tema...",
+  "filters": "Filtros",
+  "clear_filters": "Limpar filtros",
+  "results": "resultados",
+  "result": "resultado",
+  "no_results": "Nenhuma formação encontrada com os filtros selecionados.",
+  "product": "Produto",
+  "interest_area": "Área de interesse",
+  "technology": "Tecnologia",
+  "all_levels": "Todos os níveis",
+  "type_training": "Treinamento",
+  "type_program": "Formação",
+  "all": "Todos"
 }
