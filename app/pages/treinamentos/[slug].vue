@@ -81,10 +81,6 @@ const notifyOpen = ref(false)
             {{ training.tagline }}
           </p>
 
-          <p class="max-w-3xl text-sm leading-relaxed text-muted">
-            {{ training.description }}
-          </p>
-
           <div class="flex flex-wrap gap-3 pt-2">
             <button
               type="button"
@@ -151,6 +147,62 @@ const notifyOpen = ref(false)
             <p class="mt-1.5 text-sm font-medium text-white/90">
               {{ meta.value }}
             </p>
+          </div>
+        </section>
+
+        <section class="space-y-4">
+          <h2 class="font-newsreader text-3xl italic text-white-shadow">
+            {{ t('hacking.about_training') }}
+          </h2>
+          <p class="text-sm leading-relaxed text-white/80">
+            {{ training.description }}
+          </p>
+          <p
+            v-if="training.about"
+            class="inline-flex items-center gap-2 rounded-md border border-amber-400/25 bg-amber-400/10 px-3 py-1.5 font-mono text-xs text-amber-200"
+          >
+            <UIcon
+              name="lucide:gauge"
+              class="size-3.5"
+            />
+            {{ training.about }}
+          </p>
+        </section>
+
+        <section
+          v-if="training.applicability || training.hardwareRequirements?.length"
+          class="space-y-4"
+        >
+          <h2 class="font-newsreader text-3xl italic text-white-shadow">
+            {{ t('hacking.applicability') }}
+          </h2>
+          <p
+            v-if="training.applicability"
+            class="text-sm leading-relaxed text-muted"
+          >
+            {{ training.applicability }}
+          </p>
+
+          <div
+            v-if="training.hardwareRequirements?.length"
+            class="rounded-xl border border-white/10 bg-white/[0.03] p-5"
+          >
+            <p class="mb-3 font-mono text-[10px] uppercase tracking-widest text-muted">
+              {{ t('hacking.hardware_requirements') }}
+            </p>
+            <ul class="grid gap-2.5 sm:grid-cols-2">
+              <li
+                v-for="req in training.hardwareRequirements"
+                :key="req"
+                class="flex items-start gap-2 text-sm text-white/80"
+              >
+                <UIcon
+                  name="lucide:cpu"
+                  class="mt-0.5 size-4 shrink-0 text-white/50"
+                />
+                {{ req }}
+              </li>
+            </ul>
           </div>
         </section>
 

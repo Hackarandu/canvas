@@ -3,8 +3,9 @@
   "title": "Apache Kafka",
   "technology": "Apache Kafka",
   "kicker": "Treinamento · Streaming Distribuído",
-  "tagline": "Do conceitual ao cluster em produção: streaming, arquitetura, APIs e operação do Apache Kafka.",
-  "description": "Treinamento hands-on sobre Apache Kafka cobrindo fundamentos de streaming e eventos, instalação, modelo de dados, arquitetura, producers/consumers, integração com aplicações, operação de cluster e tópicos avançados de segurança e monitoramento.",
+  "tagline": "Treinamento fundamental para implementação de streaming de dados distribuído com Apache Kafka.",
+  "description": "O treinamento fundamental Apache Kafka é voltado para Administradores, desenvolvedores, arquitetos de software e engenheiros de dados que pretendem conhecer o processo de implementação de um streaming de dados distribuído. O treinamento tem diversas atividades práticas simulando uma implantação e integração do Kafka a um ambiente complexo de processamento de dados. Contempla itens voltados a administração, infraestrutura e desenvolvimento.",
+  "about": "Dificuldade: Alta.",
   "image": "/assets/treinamento-apache-kafka-hackarandu.svg",
   "level": "Profissional de TI / Desenvolvedor / Arquiteto / SRE",
   "duration": "32h",
@@ -31,6 +32,7 @@
     "Prometheus",
     "JMX"
   ],
+  "applicability": "Este treinamento foi desenvolvido usando o Apache Kafka 4.3.1 e foi modificado pela última vez em 21 de Setembro de 2026.",
   "prerequisites": [
     "Conhecimento Básico em comandos Bash Shell/Linux.",
     "Conhecimento básico de Java.",
@@ -40,6 +42,12 @@
     "Todos os participantes devem trazer um notebook para realizar as atividades práticas.",
     "O Computador deve estar com acesso de administrador para possibilitar instalações de aplicativos e acesso a Internet.",
     "Para turmas In-Company não trabalhamos com limite de participantes para os treinamentos, orientamos que as turmas sejam de até 12 alunos para um melhor desempenho."
+  ],
+  "hardwareRequirements": [
+    "Memória RAM: 8 GB.",
+    "Espaço em Disco: 20 GB.",
+    "Processador: 4 Cores.",
+    "Sistemas Operacionais: GNU/Linux, Windows."
   ],
   "materials": [
     "Todos os softwares Apache Kafka e acessórios na sua última versão estável.",

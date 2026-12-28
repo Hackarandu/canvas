@@ -94,6 +94,7 @@ const commonTrainingSchema = z.object({
   kicker: z.string().nonempty(),
   tagline: z.string().nonempty(),
   description: z.string().nonempty(),
+  about: z.string().nonempty().optional(),
   image: z.string().nonempty().optional(),
   level: z.string().nonempty(),
   duration: z.string().nonempty(),
@@ -102,8 +103,10 @@ const commonTrainingSchema = z.object({
   status: z.enum(['Disponível', 'Em Breve']),
   categories: z.array(z.enum(hackingCategorySlugs)),
   stack: z.array(z.string().nonempty()),
+  applicability: z.string().nonempty().optional(),
   prerequisites: z.array(z.string().nonempty()),
   requirements: z.array(z.string().nonempty()).optional(),
+  hardwareRequirements: z.array(z.string().nonempty()).optional(),
   materials: z.array(z.string().nonempty()).optional(),
   outcomes: z.array(z.string().nonempty()),
   modules: z.array(

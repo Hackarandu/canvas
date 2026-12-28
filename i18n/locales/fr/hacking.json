@@ -15,7 +15,7 @@
   "format": "Format",
   "stack": "Stack Open Source",
   "prerequisites": "Prérequis",
-  "outcomes": "Ce que vous maîtriserez",
+  "outcomes": "Qu'est-ce que je vais apprendre ?",
   "modules": "Modules et laboratoires",
   "demo": "Leçon de démonstration",
   "demo_lab": "Laboratoire de la leçon",
@@ -70,5 +70,8 @@
   "pricing_featured": "Recommandé",
   "pricing_individual": "Individuel",
   "pricing_carreira": "Abonnement Carrière",
-  "pricing_full": "Abonnement Complet"
+  "pricing_full": "Abonnement Complet",
+  "about_training": "À propos de la formation",
+  "applicability": "Applicabilité",
+  "hardware_requirements": "Configuration matérielle minimale"
 }

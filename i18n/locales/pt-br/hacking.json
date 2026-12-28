@@ -15,7 +15,7 @@
   "format": "Formato",
   "stack": "Stack Open Source",
   "prerequisites": "Pré-requisitos",
-  "outcomes": "O que você vai dominar",
+  "outcomes": "O que vou aprender?",
   "modules": "Módulos e laboratórios",
   "demo": "Aula de demonstração",
   "demo_lab": "Laboratório da aula",
@@ -70,5 +70,8 @@
   "pricing_featured": "Recomendado",
   "pricing_individual": "Valor Individual",
   "pricing_carreira": "Assinatura Carreira",
-  "pricing_full": "Assinatura Full"
+  "pricing_full": "Assinatura Full",
+  "about_training": "Sobre o Treinamento",
+  "applicability": "Aplicabilidade",
+  "hardware_requirements": "Requisitos mínimos de hardware"
 }

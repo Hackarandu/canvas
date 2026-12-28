@@ -15,7 +15,7 @@
   "format": "Format",
   "stack": "Open Source stack",
   "prerequisites": "Prerequisites",
-  "outcomes": "What you will master",
+  "outcomes": "What will I learn?",
   "modules": "Modules and labs",
   "demo": "Demo lesson",
   "demo_lab": "Lab environment",
@@ -70,5 +70,8 @@
   "pricing_featured": "Recommended",
   "pricing_individual": "Individual",
   "pricing_carreira": "Career Subscription",
-  "pricing_full": "Full Subscription"
+  "pricing_full": "Full Subscription",
+  "about_training": "About the Training",
+  "applicability": "Applicability",
+  "hardware_requirements": "Minimum hardware requirements"
 }
