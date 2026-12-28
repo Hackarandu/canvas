@@ -169,41 +169,35 @@ const notifyOpen = ref(false)
           </p>
         </section>
 
+        <section class="space-y-4">
+          <h2 class="font-newsreader text-3xl italic text-white-shadow">
+            {{ t('hacking.outcomes') }}
+          </h2>
+          <ul class="space-y-3">
+            <li
+              v-for="outcome in training.outcomes"
+              :key="outcome"
+              class="flex items-start gap-3 text-sm leading-relaxed text-white/80"
+            >
+              <UIcon
+                name="lucide:check"
+                class="mt-0.5 size-4 shrink-0 text-emerald-400"
+              />
+              {{ outcome }}
+            </li>
+          </ul>
+        </section>
+
         <section
-          v-if="training.applicability || training.hardwareRequirements?.length"
+          v-if="training.applicability"
           class="space-y-4"
         >
           <h2 class="font-newsreader text-3xl italic text-white-shadow">
             {{ t('hacking.applicability') }}
           </h2>
-          <p
-            v-if="training.applicability"
-            class="text-sm leading-relaxed text-muted"
-          >
+          <p class="text-sm leading-relaxed text-muted">
             {{ training.applicability }}
           </p>
-
-          <div
-            v-if="training.hardwareRequirements?.length"
-            class="rounded-xl border border-white/10 bg-white/[0.03] p-5"
-          >
-            <p class="mb-3 font-mono text-[10px] uppercase tracking-widest text-muted">
-              {{ t('hacking.hardware_requirements') }}
-            </p>
-            <ul class="grid gap-2.5 sm:grid-cols-2">
-              <li
-                v-for="req in training.hardwareRequirements"
-                :key="req"
-                class="flex items-start gap-2 text-sm text-white/80"
-              >
-                <UIcon
-                  name="lucide:cpu"
-                  class="mt-0.5 size-4 shrink-0 text-white/50"
-                />
-                {{ req }}
-              </li>
-            </ul>
-          </div>
         </section>
 
         <section
@@ -262,25 +256,6 @@ const notifyOpen = ref(false)
         </section>
 
         <section class="space-y-4">
-          <h2 class="font-newsreader text-3xl italic text-white-shadow">
-            {{ t('hacking.outcomes') }}
-          </h2>
-          <ul class="space-y-3">
-            <li
-              v-for="outcome in training.outcomes"
-              :key="outcome"
-              class="flex items-start gap-3 text-sm leading-relaxed text-white/80"
-            >
-              <UIcon
-                name="lucide:check"
-                class="mt-0.5 size-4 shrink-0 text-emerald-400"
-              />
-              {{ outcome }}
-            </li>
-          </ul>
-        </section>
-
-        <section class="space-y-4">
           <div class="flex flex-wrap items-baseline justify-between gap-3">
             <h2 class="font-newsreader text-3xl italic text-white-shadow">
               {{ t('hacking.modules') }}
@@ -327,6 +302,28 @@ const notifyOpen = ref(false)
                 class="mt-0.5 size-4 shrink-0 text-white/50"
               />
               {{ requirement }}
+            </li>
+          </ul>
+        </section>
+
+        <section
+          v-if="training.hardwareRequirements?.length"
+          class="space-y-4"
+        >
+          <h2 class="font-newsreader text-3xl italic text-white-shadow">
+            {{ t('hacking.hardware_requirements') }}
+          </h2>
+          <ul class="grid gap-3 sm:grid-cols-2">
+            <li
+              v-for="req in training.hardwareRequirements"
+              :key="req"
+              class="flex items-start gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm leading-relaxed text-white/80"
+            >
+              <UIcon
+                name="lucide:cpu"
+                class="mt-0.5 size-4 shrink-0 text-white/50"
+              />
+              {{ req }}
             </li>
           </ul>
         </section>
