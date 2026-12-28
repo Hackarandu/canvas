@@ -17,10 +17,14 @@ useHackingSeo({
   title: `${training.title} · Hackarandu EdTech`,
   description: training.description,
   keywords: [
-    training.technology,
-    `treinamento ${training.technology}`,
-    `curso ${training.technology}`,
-    ...training.stack.slice(0, 5),
+    'Apache Kafka',
+    'treinamento Apache Kafka',
+    'curso Apache Kafka avançado',
+    'Kafka KRaft',
+    'Kafka Connect',
+    'Debezium',
+    'Schema Registry',
+    'streaming distribuído',
     'Open Source',
     'Software Livre',
     'Hackarandu EdTech',
@@ -185,81 +189,15 @@ const notifyOpen = ref(false)
         </section>
 
         <section
-          v-if="training.applicability || training.objective || training.audience?.length"
+          v-if="training.applicability"
           class="space-y-4"
         >
           <h2 class="font-newsreader text-3xl italic text-white-shadow">
             {{ t('hacking.applicability') }}
           </h2>
-          <p
-            v-if="training.applicability"
-            class="text-sm leading-relaxed text-muted"
-          >
+          <p class="text-sm leading-relaxed text-muted">
             {{ training.applicability }}
           </p>
-
-          <div
-            v-if="training.objective"
-            class="rounded-xl border border-white/10 bg-white/[0.03] p-5 space-y-2"
-          >
-            <p class="font-mono text-[10px] uppercase tracking-widest text-emerald-300">
-              {{ t('hacking.objective') }}
-            </p>
-            <p class="text-sm leading-relaxed text-white/80">
-              {{ training.objective }}
-            </p>
-          </div>
-
-          <div
-            v-if="training.audience?.length"
-            class="rounded-xl border border-white/10 bg-white/[0.03] p-5 space-y-3"
-          >
-            <p class="font-mono text-[10px] uppercase tracking-widest text-muted">
-              {{ t('hacking.audience') }}
-            </p>
-            <ul class="space-y-2">
-              <li
-                v-for="item in training.audience"
-                :key="item"
-                class="flex items-start gap-2.5 text-sm leading-relaxed text-white/80"
-              >
-                <UIcon
-                  name="lucide:user-round"
-                  class="mt-0.5 size-4 shrink-0 text-white/50"
-                />
-                {{ item }}
-              </li>
-            </ul>
-          </div>
-        </section>
-
-        <section
-          v-if="training.nextClass"
-          class="rounded-2xl border border-emerald-400/30 bg-emerald-400/[0.06] p-6"
-        >
-          <div class="flex flex-wrap items-center justify-between gap-4">
-            <div class="space-y-1">
-              <p class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-emerald-300">
-                <UIcon
-                  name="lucide:calendar-check"
-                  class="size-4"
-                />
-                {{ t('hacking.next_class') }}
-              </p>
-              <p class="text-sm font-medium text-white/90">{{ training.nextClass.date }}</p>
-              <p class="font-mono text-xs text-muted">{{ training.nextClass.location }}</p>
-            </div>
-            <NuxtLink
-              :to="localePath('/contact')"
-              class="inline-flex items-center gap-2 rounded-md border border-emerald-400/40 bg-emerald-400/15 px-5 py-2.5 text-sm font-medium text-emerald-100 transition hover:bg-emerald-400/25"
-            >
-              {{ t('hacking.enroll') }}
-              <UIcon
-                name="lucide:arrow-right"
-                class="size-4"
-              />
-            </NuxtLink>
-          </div>
         </section>
 
         <section
@@ -325,86 +263,6 @@ const notifyOpen = ref(false)
             <span class="font-mono text-xs text-muted">{{ training.duration }}</span>
           </div>
           <HackingModuleAccordion :modules="training.modules" />
-        </section>
-
-        <section
-          v-if="training.eadModules?.length"
-          class="space-y-4"
-        >
-          <div class="flex flex-wrap items-baseline justify-between gap-3">
-            <h2 class="font-newsreader text-3xl italic text-white-shadow">
-              {{ t('hacking.ead_modules') }}
-            </h2>
-            <span class="font-mono text-xs text-muted">EAD · On Demand</span>
-          </div>
-          <HackingModuleAccordion :modules="training.eadModules" />
-        </section>
-
-        <section
-          v-if="training.eadOffer"
-          class="rounded-2xl border border-white/10 bg-zinc-950/80 p-6 space-y-5"
-        >
-          <div class="flex flex-wrap items-baseline justify-between gap-3">
-            <h2 class="font-newsreader text-3xl italic text-white-shadow">
-              {{ t('hacking.ead_offer') }}
-            </h2>
-            <p class="flex items-baseline gap-2">
-              <span class="font-mono text-xs text-muted line-through">{{ training.eadOffer.from }}</span>
-              <span class="font-newsreader text-3xl italic text-emerald-300">{{ training.eadOffer.price }}</span>
-            </p>
-          </div>
-          <p class="font-mono text-xs text-muted">{{ training.eadOffer.note }}</p>
-          <ul class="grid gap-2 sm:grid-cols-2">
-            <li
-              v-for="item in training.eadOffer.includes"
-              :key="item"
-              class="flex items-start gap-2 text-sm leading-relaxed text-white/80"
-            >
-              <UIcon
-                name="lucide:check"
-                class="mt-0.5 size-4 shrink-0 text-emerald-400"
-              />
-              {{ item }}
-            </li>
-          </ul>
-          <NuxtLink
-            :to="localePath('/contact')"
-            class="inline-flex items-center gap-2 rounded-md border border-white/20 bg-white/10 px-5 py-2.5 text-sm font-medium text-white transition hover:bg-white/15"
-          >
-            {{ t('hacking.enroll') }}
-            <UIcon
-              name="lucide:arrow-right"
-              class="size-4"
-            />
-          </NuxtLink>
-        </section>
-
-        <section
-          v-if="training.methodology || training.modalities?.length"
-          class="space-y-4"
-        >
-          <h2 class="font-newsreader text-3xl italic text-white-shadow">
-            {{ t('hacking.modalities') }}
-          </h2>
-          <p
-            v-if="training.methodology"
-            class="text-sm leading-relaxed text-muted"
-          >
-            {{ training.methodology }}
-          </p>
-          <div
-            v-if="training.modalities?.length"
-            class="grid gap-3 sm:grid-cols-3"
-          >
-            <div
-              v-for="modality in training.modalities"
-              :key="modality.name"
-              class="rounded-xl border border-white/10 bg-white/[0.03] p-4 space-y-2"
-            >
-              <p class="text-sm font-medium text-white/90">{{ modality.name }}</p>
-              <p class="text-xs leading-relaxed text-muted">{{ modality.description }}</p>
-            </div>
-          </div>
         </section>
 
         <section class="space-y-4">
@@ -558,61 +416,6 @@ const notifyOpen = ref(false)
               </div>
             </div>
           </SpotlightCard>
-        </section>
-
-        <section
-          v-if="training.instructor"
-          class="space-y-4"
-        >
-          <h2 class="font-newsreader text-3xl italic text-white-shadow">
-            {{ t('hacking.instructor') }}
-          </h2>
-          <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-6 space-y-4">
-            <div class="flex items-center gap-4">
-              <span class="flex size-12 shrink-0 items-center justify-center rounded-full border border-emerald-400/30 bg-emerald-400/10 font-newsreader text-xl italic text-emerald-300">
-                {{ training.instructor.name.slice(0, 1) }}
-              </span>
-              <div>
-                <p class="text-base font-medium text-white/90">{{ training.instructor.name }}</p>
-                <p class="text-xs text-muted">{{ training.instructor.role }}</p>
-              </div>
-            </div>
-            <ul class="space-y-2">
-              <li
-                v-for="line in training.instructor.bio"
-                :key="line"
-                class="flex items-start gap-2.5 text-sm leading-relaxed text-white/75"
-              >
-                <UIcon
-                  name="lucide:chevron-right"
-                  class="mt-0.5 size-4 shrink-0 text-emerald-400/70"
-                />
-                {{ line }}
-              </li>
-            </ul>
-          </div>
-        </section>
-
-        <section
-          v-if="training.differentials?.length"
-          class="space-y-4"
-        >
-          <h2 class="font-newsreader text-3xl italic text-white-shadow">
-            {{ t('hacking.differentials') }}
-          </h2>
-          <ul class="grid gap-3 sm:grid-cols-2">
-            <li
-              v-for="item in training.differentials"
-              :key="item"
-              class="flex items-start gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm leading-relaxed text-white/80"
-            >
-              <UIcon
-                name="lucide:sparkles"
-                class="mt-0.5 size-4 shrink-0 text-emerald-400"
-              />
-              {{ item }}
-            </li>
-          </ul>
         </section>
       </main>
 
