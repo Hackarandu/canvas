@@ -87,6 +87,12 @@ const commonHackingSchema = z.object({
   items: z.array(commonHackingItemSchema),
 })
 
+const trainingModuleSchema = z.object({
+  title: z.string().nonempty(),
+  hours: z.string().optional(),
+  summary: z.string().nonempty(),
+})
+
 const commonTrainingSchema = z.object({
   slug: z.string().nonempty(),
   title: z.string().nonempty(),
@@ -104,18 +110,36 @@ const commonTrainingSchema = z.object({
   categories: z.array(z.enum(hackingCategorySlugs)),
   stack: z.array(z.string().nonempty()),
   applicability: z.string().nonempty().optional(),
+  objective: z.string().nonempty().optional(),
+  audience: z.array(z.string().nonempty()).optional(),
+  nextClass: z.object({
+    date: z.string().nonempty(),
+    location: z.string().nonempty(),
+  }).optional(),
   prerequisites: z.array(z.string().nonempty()),
   requirements: z.array(z.string().nonempty()).optional(),
   hardwareRequirements: z.array(z.string().nonempty()).optional(),
   materials: z.array(z.string().nonempty()).optional(),
+  methodology: z.string().nonempty().optional(),
+  modalities: z.array(z.object({
+    name: z.string().nonempty(),
+    description: z.string().nonempty(),
+  })).optional(),
   outcomes: z.array(z.string().nonempty()),
-  modules: z.array(
-    z.object({
-      title: z.string().nonempty(),
-      hours: z.string().nonempty(),
-      summary: z.string().nonempty(),
-    }),
-  ),
+  modules: z.array(trainingModuleSchema),
+  eadModules: z.array(trainingModuleSchema).optional(),
+  eadOffer: z.object({
+    from: z.string().nonempty(),
+    price: z.string().nonempty(),
+    note: z.string().nonempty(),
+    includes: z.array(z.string().nonempty()),
+  }).optional(),
+  instructor: z.object({
+    name: z.string().nonempty(),
+    role: z.string().nonempty(),
+    bio: z.array(z.string().nonempty()),
+  }).optional(),
+  differentials: z.array(z.string().nonempty()).optional(),
   demo: z.object({
     title: z.string().nonempty(),
     duration: z.string().nonempty(),

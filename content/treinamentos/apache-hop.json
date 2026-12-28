@@ -1,0 +1,255 @@
+{
+  "slug": "apache-hop",
+  "title": "Apache Hop",
+  "technology": "Apache Hop",
+  "kicker": "Treinamento 02 · Engenharia de Dados · ETL/ELT",
+  "tagline": "ETL/ELT e orquestração de dados com Apache Hop, Open Source e on-premise, sem vendor lock-in.",
+  "description": "O treinamento Apache Hop da Ambiente Livre forma profissionais em processos de ETL/ELT (Extract, Transform, Load) usando ferramentas Open Source e on-premise, sem vendor lock-in. Apache Hop (Hop Orchestration Platform) é um projeto Top Level da Apache Software Foundation, criado como evolução do Pentaho Data Integration (Kettle/PDI). É uma poderosa ferramenta para transformação de dados, capaz de realizar migração de dados, conversão entre sistemas, carga em data warehouses e data lakes, além de tarefas avançadas como transferência de arquivos, integração com webservices (SOAP ou REST), envio automatizado de e-mails e orquestração de pipelines via schedules. Indicado para quem busca alternativas Open Source robustas ao Pentaho Data Integration, Talend, Informatica ou SSIS, com curadoria técnica de quem atua há 22 anos no mercado de tecnologia Open Source no Brasil.",
+  "about": "Dificuldade: Média.",
+  "image": "/assets/treinamento-apache-hop-hackarandu.svg",
+  "level": "Básico / Intermediário",
+  "duration": "24h",
+  "pace": "3 dias · 8h/dia",
+  "format": "Presencial · Online Ao Vivo · In Company",
+  "status": "Disponível",
+  "categories": [
+    "hacking-tracks",
+    "hacking-career",
+    "hacking-camp"
+  ],
+  "stack": [
+    "Apache Hop",
+    "Pentaho Data Integration",
+    "SQL ANSI",
+    "OLAP",
+    "Docker",
+    "API REST",
+    "JSON",
+    "XML",
+    "JavaScript",
+    "AWS S3",
+    "Microsoft Azure Storage",
+    "Google Cloud Storage"
+  ],
+  "applicability": "Este treinamento foi desenvolvido usando o Apache Hop 2.12 e foi modificado pela última vez em 08 de Junho de 2026.",
+  "objective": "Ministrar as principais funcionalidades e técnicas do Apache Hop para extração, transformação, carga e orquestração de dados em ambientes corporativos open source.",
+  "audience": [
+    "Desenvolvedores de ETL",
+    "Engenheiros de Dados",
+    "Analistas de Negócio",
+    "Analistas de Business Intelligence",
+    "DBAs",
+    "Desenvolvedores de Sistemas",
+    "Analistas de Suporte que buscam alternativas Open Source ao Pentaho PDI, Talend, Informatica ou SSIS"
+  ],
+  "nextClass": {
+    "date": "13 de Julho de 2026 - 15 de Julho de 2026 · 08:30 - 17:30",
+    "location": "Online Ao Vivo"
+  },
+  "prerequisites": [
+    "Conhecimento básico em lógica de programação.",
+    "Conhecimento básico banco de dados.",
+    "Conhecimento em SQL ANSI."
+  ],
+  "requirements": [
+    "Notebook: para o treinamento presencial os participantes devem trazer notebook para realizar as atividades práticas.",
+    "Acesso Admin: o computador deve estar com acesso de administrador para instalações.",
+    "Conectividade: para a modalidade Online, é necessário contar com uma boa conexão com a Internet.",
+    "In-Company: sem limite de alunos, mas orientamos turmas de até 15 para melhor desempenho."
+  ],
+  "hardwareRequirements": [
+    "Memória RAM: 4GB.",
+    "Espaço em Disco: 5GB.",
+    "Processador: Dual-core AMD 64, EM64T.",
+    "Sistemas Operacionais: GNU/Linux, Windows."
+  ],
+  "materials": [
+    "Todos os softwares Apache Hop e acessórios na sua última versão estável.",
+    "Material próprio em Português do Brasil.",
+    "Apresentações (slides do treinamento) desenvolvidas pela equipe Ambiente Livre.",
+    "Apostilas digitais dos softwares desenvolvidas pela Ambiente Livre.",
+    "Apostilas com exercícios práticos desenvolvidos no treinamento.",
+    "Materiais e documentações complementares desenvolvido pela Comunidade Open Source Mundial."
+  ],
+  "methodology": "Todos os dias serão apresentados novos recursos e conceitos e avaliados através de exercícios práticos em todas as aulas.",
+  "modalities": [
+    {
+      "name": "Presencial",
+      "description": "Abrimos turmas onde se pode inscrever. Atuamos na maioria das capitais brasileiras."
+    },
+    {
+      "name": "On Line Ao Vivo",
+      "description": "Fazemos a transmissão online do treinamento ao vivo e em tempo real."
+    },
+    {
+      "name": "In Company",
+      "description": "Turmas fechadas para empresas a custo único para até 15 alunos."
+    }
+  ],
+  "outcomes": [
+    "Implantar e configurar o Apache Hop.",
+    "Construir pipelines e workflow para tratamento e transferência de dados.",
+    "Boas práticas de criação de datawarehouse.",
+    "Agendar e rotinas de pipelines e workflow.",
+    "Integrar com ferramentas modernas do stack de dados Open Source.",
+    "Instalar plugins e realizar deploy do Apache Hop em Docker."
+  ],
+  "modules": [
+    {
+      "title": "Conceituais",
+      "hours": "",
+      "summary": "Introdução a Business Intelligence; introdução a Datawarehouse; o que é ETL? (Extração, Transformação e Carga); histórico do Apache Hop; licenciamento do Apache Hop; Software Livre x Open Source; a Apache Software Foundation; diferenças do Pentaho Data Integration X Talend X Apache Hop; empresas usando Apache Hop no Mundo; empresas usando Apache Hop no Brasil; Putki Enterprise; comunidade Apache Hop."
+    },
+    {
+      "title": "Instalação - Apache Hop",
+      "hours": "",
+      "summary": "Pré-requisitos; instalação do Apache Hop; ambiente Server (Produção e Desenvolvimento); configurações do Apache Hop."
+    },
+    {
+      "title": "Fundamentos do Apache Hop",
+      "hours": "",
+      "summary": "Arquitetura do Apache Hop; componentes do Apache Hop; Hop GUI; Hop Server; File Dialog; Hop Web; conexões; Hop Conf; Hop run; Hop Search; Hop-encrypt; Hop Import; Hop Translate."
+    },
+    {
+      "title": "Pipelines com Apache Hop",
+      "hours": "",
+      "summary": "Pipeline Editor; criando um Pipeline; executando, pré-visualizando e debugando um pipeline; configurações de execução de pipelines; testes unitários; Metadata Injection; transformações; logs do pipeline."
+    },
+    {
+      "title": "Desenvolvendo Pipelines",
+      "hours": "",
+      "summary": "Transformando dados em bases de dados Dimensionais (OLAP); integração entre Sistemas Transacionais; merge de dados; constantes; explorando componentes; envio de e-mails; planilhas em bases SQL e bases SQL em planilhas; arquivos texto em bases SQL e bases SQL em arquivos texto (posicional ou delimitado); Webservices (REST e SOAP); arquivos JSON e XML; manipulando o pipeline com JavaScript; condicionais; componentes para Big Data."
+    },
+    {
+      "title": "Workflows Apache Hop",
+      "hours": "",
+      "summary": "Criando um Workflow; executando e debugando um workflow; configurações de execução de Workflows; logs do Workflow; manipulando file systems; transferências de arquivos (FTP, SSH, etc)."
+    },
+    {
+      "title": "Funcionalidades Complementares Apache Hop",
+      "hours": "",
+      "summary": "Automatizando Workflows e Pipelines; variáveis; passando parâmetros via linha de comando; passagem de parâmetro entre pipelines e workflows; Virtual File System (AWS S3, Microsoft Azure Storage, Google Cloud Storage, Google Drive); trabalhando com Logs; AES Password encoder."
+    },
+    {
+      "title": "API REST do Apache Hop",
+      "hours": "",
+      "summary": "Configurando a API REST; consumindo a API REST."
+    },
+    {
+      "title": "Hop – Plugins",
+      "hours": "",
+      "summary": "Principais plugins do Apache Hop; instalando um plugin; overview de desenvolvimento de um plugin."
+    },
+    {
+      "title": "Apache Hop - Itens Gerais",
+      "hours": "",
+      "summary": "Apache Hop com Docker; participe do Projeto Apache Hop."
+    }
+  ],
+  "eadModules": [
+    {
+      "title": "Conceituais",
+      "hours": "",
+      "summary": "Introdução a Business Intelligence; introdução a Datawarehouse; o que é ETL? (Extração, Transformação e Carga); histórico do Apache Hop; licenciamento do Apache Hop; Software Livre x Open Source; a Apache Software Foundation; diferenças do Pentaho Data Integration X Talend X Apache Hop; empresas usando Apache Hop no Mundo; empresas usando Apache Hop no Brasil; Putki Enterprise; comunidade Apache Hop."
+    },
+    {
+      "title": "Instalação - Apache Hop",
+      "hours": "",
+      "summary": "Pré-requisitos; instalação do Apache Hop; ambiente Server (Produção e Desenvolvimento); configurações do Apache Hop."
+    },
+    {
+      "title": "Fundamentos do Apache Hop",
+      "hours": "",
+      "summary": "Arquitetura do Apache Hop; componentes do Apache Hop; Hop GUI; conexões."
+    },
+    {
+      "title": "Pipelines com Apache Hop",
+      "hours": "",
+      "summary": "Pipeline Editor; criando um Pipeline; executando, pré-visualizando e debugando um pipeline; configurações de execução de pipelines; transformações."
+    },
+    {
+      "title": "Desenvolvendo Pipelines",
+      "hours": "",
+      "summary": "Transformando dados em bases de dados Dimensionais (OLAP); integração entre Sistemas Transacionais; merge de dados; constantes; explorando componentes; planilhas em bases SQL e vice-versa; arquivos texto em bases SQL e vice-versa (posicional ou delimitado); Webservices (REST e SOAP); JSON; XML; JavaScript; condicionais; componentes para Big Data."
+    },
+    {
+      "title": "Workflows Apache Hop",
+      "hours": "",
+      "summary": "Criando um Workflow; executando e debugando um workflow; configurações de execução de Workflows."
+    },
+    {
+      "title": "Funcionalidades Complementares Apache Hop",
+      "hours": "",
+      "summary": "Automatizando Workflows e Pipelines; variáveis; passando parâmetros via linha de comando; passagem de parâmetro entre pipelines e workflows."
+    },
+    {
+      "title": "API REST do Apache Hop",
+      "hours": "",
+      "summary": "Configurando a API REST; consumindo a API REST."
+    },
+    {
+      "title": "Hop – Plugins",
+      "hours": "",
+      "summary": "Principais plugins do Apache Hop; instalando um plugin; overview de desenvolvimento de um plugin."
+    },
+    {
+      "title": "Apache Hop - Itens Gerais",
+      "hours": "",
+      "summary": "Apache Hop com Docker; participe do Projeto Apache Hop."
+    }
+  ],
+  "eadOffer": {
+    "from": "R$ 1.200,00",
+    "price": "R$ 550,00",
+    "note": "Pagamento via PayPal · Acesso vitalício",
+    "includes": [
+      "3:10 horas de vídeo aulas (5 aulas conceituais + 19 aulas de hacks práticos)",
+      "Virtual machine (configurada para exercícios)",
+      "3 Artefatos de código aberto",
+      "23 Hacks documentados e em vídeo",
+      "10 Arquivos de apresentação com 182 slides",
+      "Acesso vitalício",
+      "Certificado de conclusão"
+    ]
+  },
+  "instructor": {
+    "name": "Miguel Domiciano Vieira",
+    "role": "Desenvolvedor e Consultor em Apache Hop e Pentaho · Instrutor de Apache Hop e GLPI",
+    "bio": [
+      "Desenvolvedor e Consultor em Apache Hop e Pentaho.",
+      "Desenvolvedor e Consultor GLPI ITSM.",
+      "Instrutor de Apache Hop e GLPI.",
+      "Experiência de 3 anos com tecnologias Open Source (GLPI, Pentaho, Apache Hop, Apache Superset, Apache NiFi, Trino, Grafana, Docker, Kubernetes, Moodle e Joomla).",
+      "Formado como Técnico em Informática pelo Instituto Federal do Paraná - IFPR; cursando Tecnologia em Análise e Desenvolvimento de Sistemas no IFPR.",
+      "Capacitou empresas como SERPRO, TRE-MA e UNIFESSPA.",
+      "Atuou em projetos de implementação do GLPI em empresas como Maxipark, Agrogen, TRE-MT e Ambiente Livre.",
+      "Atuou em projetos de integração de dados em empresas como JBS, RHNumbers e AgroCRM."
+    ]
+  },
+  "differentials": [
+    "A Ambiente Livre tem 22 anos no mercado, pioneirismo na oferta de consultoria, treinamentos, projetos e suporte em softwares de código-fonte aberto e software livre.",
+    "5.007 profissionais capacitados em 399 turmas ministradas.",
+    "Atuação global: 845 empresas impactadas em projetos, consultorias e treinamentos no Brasil, América Latina, Europa e África.",
+    "Networking entre profissionais, comunidades e startups de tecnologias Open Source e Free Software.",
+    "Treinamentos baseados em experiência de projetos e consultorias, 2.980 tutoriais documentados, atualizados e disponibilizados de forma vitalícia em EAD.",
+    "Empresa 100% focada em Open Source e Free Software e contribuidora com equipe atuante nos projetos e eventos de código aberto.",
+    "Apoio na criação de 4 startups / Spin-off baseadas em soluções Open Source ou Free Software."
+  ],
+  "demo": {
+    "title": "Apache Hop na prática: construindo seu primeiro pipeline",
+    "duration": "18 min",
+    "summary": "Aula de degustação com instalação do Apache Hop, criação de pipeline e workflow, mostrando transformação e transferência de dados entre sistemas.",
+    "lab": "Ambiente com Apache Hop configurado, conexões de exemplo e roteiro guiado de pipeline e workflow.",
+    "repo": "https://github.com/ambientelivre/hackarandu-demo-apache-hop"
+  },
+  "access": {
+    "plans": [
+      "B2C",
+      "B2B",
+      "B2G"
+    ],
+    "note": "Turmas abertas Online Ao Vivo, presenciais nas capitais brasileiras e In Company com custo único para até 15 alunos. Curitiba - Hub de Inovação - MindHub - Av. Visc. de Guarapuava, 3263 - Centro, Curitiba - PR · +55 (41) 99121-0655.",
+    "kitInex": true
+  },
+  "featured": true
+}

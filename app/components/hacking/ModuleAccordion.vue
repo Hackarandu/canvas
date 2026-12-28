@@ -1,15 +1,13 @@
 <script setup lang="ts">
-import type { HackingItem } from '~/composables/useHackingCatalog'
-
 const props = defineProps<{
-  modules: HackingItem['modules']
+  modules: { title: string, summary: string, hours?: string }[]
 }>()
 
 const items = computed(() =>
   props.modules.map((module, index) => ({
     label: `${String(index + 1).padStart(2, '0')} · ${module.title}`,
     content: module.summary,
-    hours: module.hours,
+    hours: module.hours ?? '',
   })),
 )
 </script>

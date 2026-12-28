@@ -73,5 +73,14 @@
   "pricing_full": "Abonnement Complet",
   "about_training": "À propos de la formation",
   "applicability": "Applicabilité",
-  "hardware_requirements": "Configuration matérielle minimale"
+  "hardware_requirements": "Configuration matérielle minimale",
+  "objective": "Objectif",
+  "audience": "Public cible",
+  "next_class": "Prochaine session",
+  "enroll": "S'inscrire",
+  "ead_modules": "Programme · EAD à la demande",
+  "ead_offer": "Tarif de la formation · EAD à la demande",
+  "modalities": "Modalités de formation",
+  "instructor": "Formateur",
+  "differentials": "Atouts d'Ambiente Livre"
 }

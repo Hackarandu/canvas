@@ -73,5 +73,14 @@
   "pricing_full": "Full Subscription",
   "about_training": "About the Training",
   "applicability": "Applicability",
-  "hardware_requirements": "Minimum hardware requirements"
+  "hardware_requirements": "Minimum hardware requirements",
+  "objective": "Objective",
+  "audience": "Target audience",
+  "next_class": "Next cohort",
+  "enroll": "Enroll",
+  "ead_modules": "Curriculum · On-Demand E-Learning",
+  "ead_offer": "Training price · On-Demand E-Learning",
+  "modalities": "Training formats",
+  "instructor": "Instructor",
+  "differentials": "Ambiente Livre highlights"
 }
